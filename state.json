@@ -105,6 +105,14 @@
    "positions": 0,
    "orders": 0,
    "benchmark": 48364.68
+  },
+  {
+   "date": "2026-11-30",
+   "equity": 50000.0,
+   "cash": 50000.0,
+   "positions": 0,
+   "orders": 0,
+   "benchmark": 48855.27
   }
  ],
  "positions": [],
@@ -175,7 +183,7 @@
    "cancel_date": "2026-11-13"
   }
  ],
- "last_processed": "2026-11-27",
+ "last_processed": "2026-11-30",
  "halted": false,
  "halt_reason": null,
  "breaches": [],
@@ -183,139 +191,6 @@
  "created": "2026-11-11",
  "shadow": {
   "orders": [
-   {
-    "id": "S0094",
-    "code": "QBE",
-    "qty": 85,
-    "limit": 26.49,
-    "stop": 25.46,
-    "target": 28.55,
-    "atr": 0.4943,
-    "sector": "",
-    "placed": "2026-11-25",
-    "days_live": 2,
-    "thesis": "gate: market filter: ASX 200 8692.4 below its 50-day EMA 8853.0",
-    "review": {
-     "category": "gate: market filter",
-     "why": "gate: market filter: ASX 200 8692.4 below its 50-day EMA 8853.0",
-     "expected_R": 0.333,
-     "score": 90
-    }
-   },
-   {
-    "id": "S0101",
-    "code": "IEU",
-    "qty": 57,
-    "limit": 98.13,
-    "stop": 96.6,
-    "target": 101.19,
-    "atr": 1.0141,
-    "sector": "",
-    "placed": "2026-11-26",
-    "days_live": 1,
-    "thesis": "gate: market filter: ASX 200 8763.8 below its 50-day EMA 8849.5",
-    "review": {
-     "category": "gate: market filter",
-     "why": "gate: market filter: ASX 200 8763.8 below its 50-day EMA 8849.5",
-     "expected_R": 0.229,
-     "score": 95
-    }
-   },
-   {
-    "id": "S0109",
-    "code": "TCL",
-    "qty": 222,
-    "limit": 14.91,
-    "stop": 14.52,
-    "target": 15.69,
-    "atr": 0.2596,
-    "sector": "",
-    "placed": "2026-11-27",
-    "days_live": 0,
-    "thesis": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
-    "review": {
-     "category": "gate: market filter",
-     "why": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
-     "expected_R": -0.035,
-     "score": 90
-    }
-   },
-   {
-    "id": "S0110",
-    "code": "AUB",
-    "qty": 92,
-    "limit": 31.15,
-    "stop": 30.2,
-    "target": 33.05,
-    "atr": 0.6286,
-    "sector": "",
-    "placed": "2026-11-27",
-    "days_live": 0,
-    "thesis": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
-    "review": {
-     "category": "gate: market filter",
-     "why": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
-     "expected_R": 0.004,
-     "score": 90
-    }
-   },
-   {
-    "id": "S0111",
-    "code": "ORG",
-    "qty": 278,
-    "limit": 12.3,
-    "stop": 11.99,
-    "target": 12.92,
-    "atr": 0.2055,
-    "sector": "",
-    "placed": "2026-11-27",
-    "days_live": 0,
-    "thesis": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
-    "review": {
-     "category": "gate: market filter",
-     "why": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
-     "expected_R": 0.081,
-     "score": 90
-    }
-   },
-   {
-    "id": "S0112",
-    "code": "AMC",
-    "qty": 45,
-    "limit": 66.19,
-    "stop": 64.23,
-    "target": 70.11,
-    "atr": 1.3018,
-    "sector": "",
-    "placed": "2026-11-27",
-    "days_live": 0,
-    "thesis": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
-    "review": {
-     "category": "gate: market filter",
-     "why": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
-     "expected_R": 0.072,
-     "score": 90
-    }
-   },
-   {
-    "id": "S0113",
-    "code": "BOQ",
-    "qty": 444,
-    "limit": 6.99,
-    "stop": 6.8,
-    "target": 7.37,
-    "atr": 0.1201,
-    "sector": "",
-    "placed": "2026-11-27",
-    "days_live": 0,
-    "thesis": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
-    "review": {
-     "category": "gate: market filter",
-     "why": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
-     "expected_R": 0.125,
-     "score": 90
-    }
-   },
    {
     "id": "S0114",
     "code": "NHF",
@@ -326,7 +201,7 @@
     "atr": 0.1434,
     "sector": "",
     "placed": "2026-11-27",
-    "days_live": 0,
+    "days_live": 1,
     "thesis": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
     "review": {
      "category": "gate: market filter",
@@ -336,40 +211,154 @@
     }
    },
    {
-    "id": "S0115",
+    "id": "S0117",
+    "code": "MPL",
+    "qty": 556,
+    "limit": 5.25,
+    "stop": 5.1,
+    "target": 5.55,
+    "atr": 0.0974,
+    "sector": "",
+    "placed": "2026-11-30",
+    "days_live": 0,
+    "thesis": "resistance 5.470 leaves 1.5R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 5.470 leaves 1.5R (< 2.0R)",
+     "expected_R": 0.15,
+     "score": 95
+    }
+   },
+   {
+    "id": "S0118",
+    "code": "AUB",
+    "qty": 95,
+    "limit": 31.15,
+    "stop": 30.23,
+    "target": 32.99,
+    "atr": 0.6101,
+    "sector": "",
+    "placed": "2026-11-30",
+    "days_live": 0,
+    "thesis": "resistance 32.160 leaves 1.1R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 32.160 leaves 1.1R (< 2.0R)",
+     "expected_R": 0.004,
+     "score": 95
+    }
+   },
+   {
+    "id": "S0119",
+    "code": "BOQ",
+    "qty": 329,
+    "limit": 7.17,
+    "stop": 6.91,
+    "target": 7.69,
+    "atr": 0.1201,
+    "sector": "",
+    "placed": "2026-11-30",
+    "days_live": 0,
+    "thesis": "resistance 7.470 leaves 1.2R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 7.470 leaves 1.2R (< 2.0R)",
+     "expected_R": 0.157,
+     "score": 95
+    }
+   },
+   {
+    "id": "S0120",
     "code": "BWP",
     "qty": 809,
     "limit": 3.76,
     "stop": 3.66,
     "target": 3.96,
-    "atr": 0.0634,
+    "atr": 0.0643,
     "sector": "",
-    "placed": "2026-11-27",
+    "placed": "2026-11-30",
     "days_live": 0,
-    "thesis": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
+    "thesis": "resistance 3.790 leaves 0.3R (< 2.0R)",
     "review": {
-     "category": "gate: market filter",
-     "why": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
-     "expected_R": -0.076,
+     "category": "resistance",
+     "why": "resistance 3.790 leaves 0.3R (< 2.0R)",
+     "expected_R": -0.091,
+     "score": 95
+    }
+   },
+   {
+    "id": "S0121",
+    "code": "CQR",
+    "qty": 684,
+    "limit": 3.88,
+    "stop": 3.76,
+    "target": 4.12,
+    "atr": 0.0743,
+    "sector": "",
+    "placed": "2026-11-30",
+    "days_live": 0,
+    "thesis": "resistance 3.980 leaves 0.8R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 3.980 leaves 0.8R (< 2.0R)",
+     "expected_R": -0.026,
+     "score": 95
+    }
+   },
+   {
+    "id": "S0122",
+    "code": "RMD",
+    "qty": 79,
+    "limit": 35.33,
+    "stop": 34.22,
+    "target": 37.55,
+    "atr": 0.7393,
+    "sector": "",
+    "placed": "2026-11-30",
+    "days_live": 0,
+    "thesis": "resistance 36.200 leaves 0.8R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 36.200 leaves 0.8R (< 2.0R)",
+     "expected_R": 0.011,
      "score": 90
     }
    },
    {
-    "id": "S0116",
-    "code": "CQR",
-    "qty": 684,
-    "limit": 3.87,
-    "stop": 3.75,
-    "target": 4.11,
-    "atr": 0.0754,
+    "id": "S0123",
+    "code": "SHL",
+    "qty": 139,
+    "limit": 20.65,
+    "stop": 20.02,
+    "target": 21.91,
+    "atr": 0.4154,
     "sector": "",
-    "placed": "2026-11-27",
+    "placed": "2026-11-30",
     "days_live": 0,
-    "thesis": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
+    "thesis": "replay expectancy -0.15R below 0.10R",
     "review": {
-     "category": "gate: market filter",
-     "why": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
-     "expected_R": -0.016,
+     "category": "replay odds",
+     "why": "replay expectancy -0.15R below 0.10R",
+     "expected_R": -0.146,
+     "score": 90
+    }
+   },
+   {
+    "id": "S0124",
+    "code": "FPH",
+    "qty": 26,
+    "limit": 39.55,
+    "stop": 36.14,
+    "target": 46.37,
+    "atr": 0.8337,
+    "sector": "",
+    "placed": "2026-11-30",
+    "days_live": 0,
+    "thesis": "resistance 40.150 leaves 0.2R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 40.150 leaves 0.2R (< 2.0R)",
+     "expected_R": 0.153,
      "score": 90
     }
    }
@@ -396,11 +385,11 @@
     "entry_resolution": "1m",
     "init_stop": 39.41,
     "init_risk_per_share": 2.49,
-    "bars_held": 11,
+    "bars_held": 12,
     "mfe": 42.95500183105469,
-    "mae": 41.400001525878906,
+    "mae": 41.099998474121094,
     "be_moved": false,
-    "last_close": 41.72999954223633
+    "last_close": 41.81999969482422
    },
    {
     "id": "S0033",
@@ -423,11 +412,11 @@
     "entry_resolution": "1m",
     "init_stop": 45.5,
     "init_risk_per_share": 2.38,
-    "bars_held": 8,
+    "bars_held": 9,
     "mfe": 48.060001373291016,
     "mae": 45.91999816894531,
     "be_moved": false,
-    "last_close": 46.56999969482422
+    "last_close": 46.970001220703125
    },
    {
     "id": "S0039",
@@ -450,11 +439,11 @@
     "entry_resolution": "1m",
     "init_stop": 19.1,
     "init_risk_per_share": 1.42,
-    "bars_held": 8,
+    "bars_held": 9,
     "mfe": 21.1200008392334,
     "mae": 20.3700008392334,
     "be_moved": false,
-    "last_close": 20.579999923706055
+    "last_close": 21.079999923706055
    },
    {
     "id": "S0061",
@@ -477,11 +466,11 @@
     "entry_resolution": "1m",
     "init_stop": 44.52,
     "init_risk_per_share": 1.09,
-    "bars_held": 5,
+    "bars_held": 6,
     "mfe": 47.5,
     "mae": 45.400001525878906,
     "be_moved": true,
-    "last_close": 46.220001220703125
+    "last_close": 46.40999984741211
    },
    {
     "id": "S0053",
@@ -504,11 +493,11 @@
     "entry_resolution": "1m",
     "init_stop": 163.13,
     "init_risk_per_share": 3.195,
-    "bars_held": 4,
-    "mfe": 171.24000549316406,
+    "bars_held": 5,
+    "mfe": 172.47999572753906,
     "mae": 166.14999389648438,
     "be_moved": true,
-    "last_close": 169.2899932861328
+    "last_close": 170.1999969482422
    },
    {
     "id": "S0057",
@@ -531,11 +520,11 @@
     "entry_resolution": "1m",
     "init_stop": 2.8,
     "init_risk_per_share": 0.08,
-    "bars_held": 4,
+    "bars_held": 5,
     "mfe": 2.950000047683716,
     "mae": 2.859999895095825,
     "be_moved": false,
-    "last_close": 2.880000114440918
+    "last_close": 2.9200000762939453
    },
    {
     "id": "S0067",
@@ -558,11 +547,11 @@
     "entry_resolution": "1m",
     "init_stop": 4.92,
     "init_risk_per_share": 0.185,
-    "bars_held": 4,
-    "mfe": 5.230000019073486,
+    "bars_held": 5,
+    "mfe": 5.239999771118164,
     "mae": 5.090000152587891,
     "be_moved": false,
-    "last_close": 5.199999809265137
+    "last_close": 5.21999979019165
    },
    {
     "id": "S0070",
@@ -585,11 +574,11 @@
     "entry_resolution": "1m",
     "init_stop": 4.8,
     "init_risk_per_share": 0.175,
-    "bars_held": 4,
+    "bars_held": 5,
     "mfe": 5.130000114440918,
     "mae": 4.925000190734863,
     "be_moved": false,
-    "last_close": 5.050000190734863
+    "last_close": 5.0
    },
    {
     "id": "S0078",
@@ -612,17 +601,17 @@
     "entry_resolution": "1m",
     "init_stop": 10.96,
     "init_risk_per_share": 0.28,
-    "bars_held": 3,
+    "bars_held": 4,
     "mfe": 11.420000076293945,
-    "mae": 11.130000114440918,
+    "mae": 11.045000076293945,
     "be_moved": false,
-    "last_close": 11.15999984741211
+    "last_close": 11.210000038146973
    },
    {
     "id": "S0085",
     "code": "IVV",
     "qty": 60,
-    "stop": 71.12,
+    "stop": 72.28,
     "target": 75.53,
     "atr": 0.9754,
     "sector": "",
@@ -639,11 +628,11 @@
     "entry_resolution": "1m",
     "init_stop": 71.12,
     "init_risk_per_share": 0.97,
-    "bars_held": 2,
-    "mfe": 73.0999984741211,
+    "bars_held": 3,
+    "mfe": 73.7300033569336,
     "mae": 71.73999786376953,
-    "be_moved": false,
-    "last_close": 73.05000305175781
+    "be_moved": true,
+    "last_close": 73.72000122070312
    },
    {
     "id": "S0090",
@@ -666,11 +655,11 @@
     "entry_resolution": "1m",
     "init_stop": 62.35,
     "init_risk_per_share": 2.22,
-    "bars_held": 2,
+    "bars_held": 3,
     "mfe": 66.0,
     "mae": 64.31999969482422,
     "be_moved": false,
-    "last_close": 65.33999633789062
+    "last_close": 65.83999633789062
    },
    {
     "id": "S0091",
@@ -693,11 +682,11 @@
     "entry_resolution": "1m",
     "init_stop": 3.83,
     "init_risk_per_share": 0.13,
-    "bars_held": 2,
+    "bars_held": 3,
     "mfe": 4.0,
     "mae": 3.9100000858306885,
     "be_moved": false,
-    "last_close": 3.950000047683716
+    "last_close": 3.9600000381469727
    },
    {
     "id": "S0093",
@@ -720,11 +709,37 @@
     "entry_resolution": "1m",
     "init_stop": 64.54,
     "init_risk_per_share": 2.715,
-    "bars_held": 1,
-    "mfe": 67.80999755859375,
+    "bars_held": 2,
+    "mfe": 67.8499984741211,
     "mae": 66.61499786376953,
     "be_moved": false,
-    "last_close": 67.01000213623047
+    "last_close": 67.6500015258789
+   },
+   {
+    "id": "S0111",
+    "code": "ORG",
+    "qty": 278,
+    "stop": 11.99,
+    "target": 12.92,
+    "atr": 0.2055,
+    "sector": "",
+    "thesis": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
+     "expected_R": 0.081,
+     "score": 90
+    },
+    "entry": 12.24,
+    "entry_date": "2026-11-30",
+    "entry_time": "11:00",
+    "entry_resolution": "1m",
+    "init_stop": 11.99,
+    "init_risk_per_share": 0.25,
+    "bars_held": 0,
+    "mfe": 12.324999809265137,
+    "mae": 12.194999694824219,
+    "be_moved": false
    }
   ],
   "closed": [
@@ -2732,9 +2747,177 @@
     },
     "cancel_reason": "opened 67.550, more than 0.5 ATR above the limit",
     "cancel_date": "2026-11-27"
+   },
+   {
+    "id": "S0094",
+    "code": "QBE",
+    "qty": 85,
+    "limit": 26.49,
+    "stop": 25.46,
+    "target": 28.55,
+    "atr": 0.4943,
+    "sector": "",
+    "placed": "2026-11-25",
+    "days_live": 3,
+    "thesis": "gate: market filter: ASX 200 8692.4 below its 50-day EMA 8853.0",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: ASX 200 8692.4 below its 50-day EMA 8853.0",
+     "expected_R": 0.333,
+     "score": 90
+    },
+    "cancel_reason": "not filled in 3 days",
+    "cancel_date": "2026-11-30"
+   },
+   {
+    "id": "S0101",
+    "code": "IEU",
+    "qty": 57,
+    "limit": 98.13,
+    "stop": 96.6,
+    "target": 101.19,
+    "atr": 1.0141,
+    "sector": "",
+    "placed": "2026-11-26",
+    "days_live": 2,
+    "thesis": "gate: market filter: ASX 200 8763.8 below its 50-day EMA 8849.5",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: ASX 200 8763.8 below its 50-day EMA 8849.5",
+     "expected_R": 0.229,
+     "score": 95
+    },
+    "cancel_reason": "opened 99.200, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-11-30"
+   },
+   {
+    "id": "S0109",
+    "code": "TCL",
+    "qty": 222,
+    "limit": 14.91,
+    "stop": 14.52,
+    "target": 15.69,
+    "atr": 0.2596,
+    "sector": "",
+    "placed": "2026-11-27",
+    "days_live": 1,
+    "thesis": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
+     "expected_R": -0.035,
+     "score": 90
+    },
+    "cancel_reason": "opened 15.200, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-11-30"
+   },
+   {
+    "id": "S0110",
+    "code": "AUB",
+    "qty": 92,
+    "limit": 31.15,
+    "stop": 30.2,
+    "target": 33.05,
+    "atr": 0.6286,
+    "sector": "",
+    "placed": "2026-11-27",
+    "days_live": 1,
+    "thesis": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
+     "expected_R": 0.004,
+     "score": 90
+    },
+    "cancel_reason": "opened 31.730, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-11-30"
+   },
+   {
+    "id": "S0112",
+    "code": "AMC",
+    "qty": 45,
+    "limit": 66.19,
+    "stop": 64.23,
+    "target": 70.11,
+    "atr": 1.3018,
+    "sector": "",
+    "placed": "2026-11-27",
+    "days_live": 1,
+    "thesis": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
+     "expected_R": 0.072,
+     "score": 90
+    },
+    "cancel_reason": "opened 68.000, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-11-30"
+   },
+   {
+    "id": "S0113",
+    "code": "BOQ",
+    "qty": 444,
+    "limit": 6.99,
+    "stop": 6.8,
+    "target": 7.37,
+    "atr": 0.1201,
+    "sector": "",
+    "placed": "2026-11-27",
+    "days_live": 1,
+    "thesis": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
+     "expected_R": 0.125,
+     "score": 90
+    },
+    "cancel_reason": "opened 7.070, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-11-30"
+   },
+   {
+    "id": "S0115",
+    "code": "BWP",
+    "qty": 809,
+    "limit": 3.76,
+    "stop": 3.66,
+    "target": 3.96,
+    "atr": 0.0634,
+    "sector": "",
+    "placed": "2026-11-27",
+    "days_live": 1,
+    "thesis": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
+     "expected_R": -0.076,
+     "score": 90
+    },
+    "cancel_reason": "opened 3.800, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-11-30"
+   },
+   {
+    "id": "S0116",
+    "code": "CQR",
+    "qty": 684,
+    "limit": 3.87,
+    "stop": 3.75,
+    "target": 4.11,
+    "atr": 0.0754,
+    "sector": "",
+    "placed": "2026-11-27",
+    "days_live": 1,
+    "thesis": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: ASX 200 8833.6 below its 50-day EMA 8848.9",
+     "expected_R": -0.016,
+     "score": 90
+    },
+    "cancel_reason": "opened 3.980, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-11-30"
    }
   ],
-  "next_id": 117
+  "next_id": 125
  },
  "benchmark": {
   "code": "IOZ",

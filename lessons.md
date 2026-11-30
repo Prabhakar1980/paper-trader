@@ -79,3 +79,10 @@ Read this before every run. Newest at the bottom. Process errors carry a fix; ba
 - Market filter (rule 11) shut for a ninth day, but only just: ASX 200 closed 8834 vs its 50-day EMA 8849 (8571 → 8726 → 8692 → 8764 → 8834; gap down to 15 points). No candidates reviewed, no orders placed; 8 gate-shut names went to the shadow journal. `candidates` run once only.
 - Shadows: QBE no fill (traded through only before 11:00 again); MPL, TCL, RMD, TLC, AUB, CCP, ORG, BOQ, AMC cancelled on the open filter after a gap-up; CBA shadow stop moved to breakeven. No new shadow closes; still under 10 per category, so no conclusion.
 - IOZ line $48,365; account +$1,635 ahead by holding cash (narrowing as the market recovers). If the filter reopens next week, expect pullback limits to keep getting skipped by gap-ups; that is the open filter working, not a reason to chase.
+
+## 2026-11-30
+- No closed trades; nothing to tag. No pending orders were live.
+- Market filter (rule 11) reopened after nine days shut: ASX 200 closed 8929 above its 50-day EMA 8852. `candidates` run once: 1976 scanned, 272 passed gates, 53 shortlisted, 0 passed. 15 of 16 checked failed rule 16 resistance (0.2R to 1.8R; AMC closest at 1.8R), SHL failed replay expectancy (-0.15R). Nothing reached the news/debate stage, so no skips to log and no orders placed.
+- After a sharp recovery rally most names sit just under recent swing highs, so rule 16 bites. That is the rule working as written; do not loosen it (resistance shadows 5 closed, all stops, avg -1.04R).
+- Shadows: ORG filled at 11:00; IVV shadow stop moved to breakeven; QBE expired unfilled; IEU, TCL, AUB, AMC, BOQ, BWP, CQR cancelled on the open filter after a gap-up.
+- IOZ line $48,855; account +$1,145 ahead by holding cash (narrowing as the market recovers). Still not evidence of skill.
