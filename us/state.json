@@ -17,13 +17,21 @@
    "positions": 0,
    "orders": 0,
    "benchmark": 50810.66
+  },
+  {
+   "date": "2026-11-30",
+   "equity": 50000.0,
+   "cash": 50000.0,
+   "positions": 0,
+   "orders": 0,
+   "benchmark": 51131.57
   }
  ],
  "positions": [],
  "orders": [],
  "closed": [],
  "cancelled": [],
- "last_processed": "2026-11-27",
+ "last_processed": "2026-11-30",
  "halted": false,
  "halt_reason": null,
  "breaches": [],
@@ -32,216 +40,238 @@
  "shadow": {
   "orders": [
    {
+    "id": "S0017",
+    "code": "MCK",
+    "qty": 1,
+    "limit": 1040.68,
+    "stop": 951.65,
+    "target": 1218.74,
+    "atr": 23.963,
+    "sector": "",
+    "placed": "2026-11-30",
+    "days_live": 0,
+    "thesis": "gate: market filter: S&P 500 7344.7 below its 50-day EMA 7505.4",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: S&P 500 7344.7 below its 50-day EMA 7505.4",
+     "expected_R": 0.19,
+     "score": 95
+    }
+   },
+   {
+    "id": "S0018",
+    "code": "COST",
+    "qty": 3,
+    "limit": 1071.83,
+    "stop": 1043.53,
+    "target": 1128.43,
+    "atr": 18.8626,
+    "sector": "",
+    "placed": "2026-11-30",
+    "days_live": 0,
+    "thesis": "gate: market filter: S&P 500 7344.7 below its 50-day EMA 7505.4",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: S&P 500 7344.7 below its 50-day EMA 7505.4",
+     "expected_R": 0.22,
+     "score": 95
+    }
+   },
+   {
+    "id": "S0019",
+    "code": "MRSH",
+    "qty": 10,
+    "limit": 211.06,
+    "stop": 201.88,
+    "target": 229.42,
+    "atr": 4.6417,
+    "sector": "",
+    "placed": "2026-11-30",
+    "days_live": 0,
+    "thesis": "gate: market filter: S&P 500 7344.7 below its 50-day EMA 7505.4",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: S&P 500 7344.7 below its 50-day EMA 7505.4",
+     "expected_R": 0.179,
+     "score": 95
+    }
+   },
+   {
+    "id": "S0020",
+    "code": "BRK.B",
+    "qty": 7,
+    "limit": 570.81,
+    "stop": 557.34,
+    "target": 597.75,
+    "atr": 8.9795,
+    "sector": "",
+    "placed": "2026-11-30",
+    "days_live": 0,
+    "thesis": "gate: market filter: S&P 500 7344.7 below its 50-day EMA 7505.4",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: S&P 500 7344.7 below its 50-day EMA 7505.4",
+     "expected_R": 0.232,
+     "score": 95
+    }
+   },
+   {
+    "id": "S0021",
+    "code": "MMM",
+    "qty": 8,
+    "limit": 188.68,
+    "stop": 177.43,
+    "target": 211.18,
+    "atr": 4.6071,
+    "sector": "",
+    "placed": "2026-11-30",
+    "days_live": 0,
+    "thesis": "gate: market filter: S&P 500 7344.7 below its 50-day EMA 7505.4",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: S&P 500 7344.7 below its 50-day EMA 7505.4",
+     "expected_R": 0.106,
+     "score": 95
+    }
+   },
+   {
+    "id": "S0022",
+    "code": "RSG",
+    "qty": 13,
+    "limit": 250.23,
+    "stop": 242.91,
+    "target": 264.87,
+    "atr": 4.8736,
+    "sector": "",
+    "placed": "2026-11-30",
+    "days_live": 0,
+    "thesis": "gate: market filter: S&P 500 7344.7 below its 50-day EMA 7505.4",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: S&P 500 7344.7 below its 50-day EMA 7505.4",
+     "expected_R": 0.219,
+     "score": 95
+    }
+   },
+   {
+    "id": "S0023",
+    "code": "EG",
+    "qty": 7,
+    "limit": 426.03,
+    "stop": 412.54,
+    "target": 453.01,
+    "atr": 8.9887,
+    "sector": "",
+    "placed": "2026-11-30",
+    "days_live": 0,
+    "thesis": "gate: market filter: S&P 500 7344.7 below its 50-day EMA 7505.4",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: S&P 500 7344.7 below its 50-day EMA 7505.4",
+     "expected_R": 0.364,
+     "score": 95
+    }
+   },
+   {
+    "id": "S0024",
+    "code": "ADP",
+    "qty": 6,
+    "limit": 313.62,
+    "stop": 297.95,
+    "target": 344.96,
+    "atr": 6.6339,
+    "sector": "",
+    "placed": "2026-11-30",
+    "days_live": 0,
+    "thesis": "gate: market filter: S&P 500 7344.7 below its 50-day EMA 7505.4",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: S&P 500 7344.7 below its 50-day EMA 7505.4",
+     "expected_R": 0.192,
+     "score": 95
+    }
+   }
+  ],
+  "positions": [
+   {
     "id": "S0002",
     "code": "KO",
     "qty": 23,
-    "limit": 97.01,
     "stop": 92.81,
     "target": 105.41,
     "atr": 1.8464,
     "sector": "",
-    "placed": "2026-11-25",
-    "days_live": 1,
     "thesis": "gate: market filter: S&P 500 7182.8 below its 50-day EMA 7520.7",
     "review": {
      "category": "gate: market filter",
      "why": "gate: market filter: S&P 500 7182.8 below its 50-day EMA 7520.7",
      "expected_R": 0.369,
      "score": 95
-    }
-   },
-   {
-    "id": "S0005",
-    "code": "PG",
-    "qty": 19,
-    "limit": 171.59,
-    "stop": 166.57,
-    "target": 181.63,
-    "atr": 3.1671,
-    "sector": "",
-    "placed": "2026-11-25",
-    "days_live": 1,
-    "thesis": "gate: market filter: S&P 500 7182.8 below its 50-day EMA 7520.7",
-    "review": {
-     "category": "gate: market filter",
-     "why": "gate: market filter: S&P 500 7182.8 below its 50-day EMA 7520.7",
-     "expected_R": 0.165,
-     "score": 90
-    }
+    },
+    "entry": 96.4,
+    "entry_date": "2026-11-30",
+    "entry_time": "10:30",
+    "entry_resolution": "1m",
+    "init_stop": 92.81,
+    "init_risk_per_share": 3.59,
+    "bars_held": 0,
+    "mfe": 96.69499969482422,
+    "mae": 95.86000061035156,
+    "be_moved": false
    },
    {
     "id": "S0008",
     "code": "WRB",
     "qty": 32,
-    "limit": 78.66,
     "stop": 75.67,
     "target": 84.64,
     "atr": 1.5509,
     "sector": "",
-    "placed": "2026-11-25",
-    "days_live": 1,
     "thesis": "gate: market filter: S&P 500 7182.8 below its 50-day EMA 7520.7",
     "review": {
      "category": "gate: market filter",
      "why": "gate: market filter: S&P 500 7182.8 below its 50-day EMA 7520.7",
      "expected_R": 0.082,
      "score": 90
-    }
-   },
-   {
-    "id": "S0009",
-    "code": "COST",
-    "qty": 1,
-    "limit": 1078.83,
-    "stop": 983.26,
-    "target": 1269.97,
-    "atr": 18.877,
-    "sector": "",
-    "placed": "2026-11-27",
-    "days_live": 0,
-    "thesis": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
-    "review": {
-     "category": "gate: market filter",
-     "why": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
-     "expected_R": 0.138,
-     "score": 90
-    }
-   },
-   {
-    "id": "S0010",
-    "code": "BDX",
-    "qty": 14,
-    "limit": 217.47,
-    "stop": 210.56,
-    "target": 231.29,
-    "atr": 4.6021,
-    "sector": "",
-    "placed": "2026-11-27",
-    "days_live": 0,
-    "thesis": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
-    "review": {
-     "category": "gate: market filter",
-     "why": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
-     "expected_R": 0.311,
-     "score": 90
-    }
-   },
-   {
-    "id": "S0011",
-    "code": "MCK",
-    "qty": 1,
-    "limit": 1040.68,
-    "stop": 951.59,
-    "target": 1218.86,
-    "atr": 24.5939,
-    "sector": "",
-    "placed": "2026-11-27",
-    "days_live": 0,
-    "thesis": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
-    "review": {
-     "category": "gate: market filter",
-     "why": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
-     "expected_R": 0.173,
-     "score": 90
-    }
-   },
-   {
-    "id": "S0012",
-    "code": "EG",
-    "qty": 5,
-    "limit": 432.06,
-    "stop": 413.69,
-    "target": 468.8,
-    "atr": 9.0515,
-    "sector": "",
-    "placed": "2026-11-27",
-    "days_live": 0,
-    "thesis": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
-    "review": {
-     "category": "gate: market filter",
-     "why": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
-     "expected_R": 0.363,
-     "score": 90
-    }
+    },
+    "entry": 78.66,
+    "entry_date": "2026-11-30",
+    "entry_time": "10:34",
+    "entry_resolution": "1m",
+    "init_stop": 75.67,
+    "init_risk_per_share": 2.99,
+    "bars_held": 0,
+    "mfe": 78.7300033569336,
+    "mae": 77.73999786376953,
+    "be_moved": false
    },
    {
     "id": "S0013",
     "code": "CAH",
     "qty": 2,
-    "limit": 281.34,
     "stop": 242.87,
     "target": 358.28,
     "atr": 6.1834,
     "sector": "",
-    "placed": "2026-11-27",
-    "days_live": 0,
     "thesis": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
     "review": {
      "category": "gate: market filter",
      "why": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
      "expected_R": 0.151,
      "score": 90
-    }
-   },
-   {
-    "id": "S0014",
-    "code": "BRK.B",
-    "qty": 7,
-    "limit": 570.56,
-    "stop": 557.12,
-    "target": 597.44,
-    "atr": 8.9598,
-    "sector": "",
-    "placed": "2026-11-27",
-    "days_live": 0,
-    "thesis": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
-    "review": {
-     "category": "gate: market filter",
-     "why": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
-     "expected_R": 0.23,
-     "score": 90
-    }
-   },
-   {
-    "id": "S0015",
-    "code": "RSG",
-    "qty": 13,
-    "limit": 250.23,
-    "stop": 242.83,
-    "target": 265.03,
-    "atr": 4.9281,
-    "sector": "",
-    "placed": "2026-11-27",
-    "days_live": 0,
-    "thesis": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
-    "review": {
-     "category": "gate: market filter",
-     "why": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
-     "expected_R": 0.221,
-     "score": 90
-    }
-   },
-   {
-    "id": "S0016",
-    "code": "MSCI",
-    "qty": 3,
-    "limit": 630.21,
-    "stop": 605.62,
-    "target": 679.39,
-    "atr": 15.7553,
-    "sector": "",
-    "placed": "2026-11-27",
-    "days_live": 0,
-    "thesis": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
-    "review": {
-     "category": "gate: market filter",
-     "why": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
-     "expected_R": 0.151,
-     "score": 90
-    }
+    },
+    "entry": 281.26,
+    "entry_date": "2026-11-30",
+    "entry_time": "10:30",
+    "entry_resolution": "1m",
+    "init_stop": 242.87,
+    "init_risk_per_share": 38.39,
+    "bars_held": 0,
+    "mfe": 282.1400146484375,
+    "mae": 280.3800048828125,
+    "be_moved": false
    }
   ],
-  "positions": [],
   "closed": [],
   "cancelled": [
    {
@@ -348,9 +378,177 @@
     },
     "cancel_reason": "opened 368.225, more than 0.5 ATR above the limit",
     "cancel_date": "2026-11-27"
+   },
+   {
+    "id": "S0005",
+    "code": "PG",
+    "qty": 19,
+    "limit": 171.59,
+    "stop": 166.57,
+    "target": 181.63,
+    "atr": 3.1671,
+    "sector": "",
+    "placed": "2026-11-25",
+    "days_live": 2,
+    "thesis": "gate: market filter: S&P 500 7182.8 below its 50-day EMA 7520.7",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: S&P 500 7182.8 below its 50-day EMA 7520.7",
+     "expected_R": 0.165,
+     "score": 90
+    },
+    "cancel_reason": "opened 173.845, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-11-30"
+   },
+   {
+    "id": "S0009",
+    "code": "COST",
+    "qty": 1,
+    "limit": 1078.83,
+    "stop": 983.26,
+    "target": 1269.97,
+    "atr": 18.877,
+    "sector": "",
+    "placed": "2026-11-27",
+    "days_live": 1,
+    "thesis": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
+     "expected_R": 0.138,
+     "score": 90
+    },
+    "cancel_reason": "opened 1096.000, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-11-30"
+   },
+   {
+    "id": "S0010",
+    "code": "BDX",
+    "qty": 14,
+    "limit": 217.47,
+    "stop": 210.56,
+    "target": 231.29,
+    "atr": 4.6021,
+    "sector": "",
+    "placed": "2026-11-27",
+    "days_live": 1,
+    "thesis": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
+     "expected_R": 0.311,
+     "score": 90
+    },
+    "cancel_reason": "opened 220.000, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-11-30"
+   },
+   {
+    "id": "S0011",
+    "code": "MCK",
+    "qty": 1,
+    "limit": 1040.68,
+    "stop": 951.59,
+    "target": 1218.86,
+    "atr": 24.5939,
+    "sector": "",
+    "placed": "2026-11-27",
+    "days_live": 1,
+    "thesis": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
+     "expected_R": 0.173,
+     "score": 90
+    },
+    "cancel_reason": "opened 1075.000, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-11-30"
+   },
+   {
+    "id": "S0012",
+    "code": "EG",
+    "qty": 5,
+    "limit": 432.06,
+    "stop": 413.69,
+    "target": 468.8,
+    "atr": 9.0515,
+    "sector": "",
+    "placed": "2026-11-27",
+    "days_live": 1,
+    "thesis": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
+     "expected_R": 0.363,
+     "score": 90
+    },
+    "cancel_reason": "opened 437.090, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-11-30"
+   },
+   {
+    "id": "S0014",
+    "code": "BRK.B",
+    "qty": 7,
+    "limit": 570.56,
+    "stop": 557.12,
+    "target": 597.44,
+    "atr": 8.9598,
+    "sector": "",
+    "placed": "2026-11-27",
+    "days_live": 1,
+    "thesis": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
+     "expected_R": 0.23,
+     "score": 90
+    },
+    "cancel_reason": "opened 580.867, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-11-30"
+   },
+   {
+    "id": "S0015",
+    "code": "RSG",
+    "qty": 13,
+    "limit": 250.23,
+    "stop": 242.83,
+    "target": 265.03,
+    "atr": 4.9281,
+    "sector": "",
+    "placed": "2026-11-27",
+    "days_live": 1,
+    "thesis": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
+     "expected_R": 0.221,
+     "score": 90
+    },
+    "cancel_reason": "opened 252.700, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-11-30"
+   },
+   {
+    "id": "S0016",
+    "code": "MSCI",
+    "qty": 3,
+    "limit": 630.21,
+    "stop": 605.62,
+    "target": 679.39,
+    "atr": 15.7553,
+    "sector": "",
+    "placed": "2026-11-27",
+    "days_live": 1,
+    "thesis": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: S&P 500 7297.5 below its 50-day EMA 7511.9",
+     "expected_R": 0.151,
+     "score": 90
+    },
+    "cancel_reason": "opened 638.710, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-11-30"
    }
   ],
-  "next_id": 17
+  "next_id": 25
  },
  "benchmark": {
   "code": "SPY",

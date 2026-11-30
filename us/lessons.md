@@ -15,3 +15,9 @@ Read this before every US run, together with ../lessons.md (the ASX lessons appl
 - No closed trades; nothing to tag. No positions, no pending orders.
 - Market filter (rule 11) shut for a second session: S&P 500 closed 7297.5 below its 50-day EMA 7511.9 (7183 → 7298; gap to EMA narrowed from 338 to 214 points). No candidates reviewed, no orders placed; 8 gate-shut names (COST, BDX, MCK, EG, CAH, BRK.B, RSG, MSCI) went to the shadow journal. `candidates` run once only.
 - Shadows from 25 Nov: KO and PG no fill (traded through only before 10:30); CB, AEE, MCK, CAH, HLT cancelled on the open filter after a gap-up. No shadow closes yet.
+
+## 2026-11-30
+- No closed trades; nothing to tag. No positions, no pending orders.
+- Market filter (rule 11) shut for a third session: S&P 500 closed 7344.7 below its 50-day EMA 7505.4 (7183 → 7298 → 7345; gap to EMA narrowed to 161 points). No candidates reviewed, no orders placed; 8 gate-shut names (MCK, COST, MRSH, BRK.B, MMM, RSG, EG, ADP) went to the shadow journal. `candidates` run once only.
+- Shadows: KO (10:30), WRB (10:34) and CAH (10:30) filled; PG, COST, BDX, MCK, EG, BRK.B, RSG, MSCI cancelled on the open filter after a gap-up. 11 market-filter shadows live, none closed.
+- SPY line US$51,132; account US$1,132 behind by holding cash while the market recovers. Not evidence either way.
