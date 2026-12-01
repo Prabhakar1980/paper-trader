@@ -86,3 +86,12 @@ Read this before every run. Newest at the bottom. Process errors carry a fix; ba
 - After a sharp recovery rally most names sit just under recent swing highs, so rule 16 bites. That is the rule working as written; do not loosen it (resistance shadows 5 closed, all stops, avg -1.04R).
 - Shadows: ORG filled at 11:00; IVV shadow stop moved to breakeven; QBE expired unfilled; IEU, TCL, AUB, AMC, BOQ, BWP, CQR cancelled on the open filter after a gap-up.
 - IOZ line $48,855; account +$1,145 ahead by holding cash (narrowing as the market recovers). Still not evidence of skill.
+
+## 2026-12-01
+- No closed trades; nothing to tag. No pending orders were live.
+- Market filter (rule 11) open for a second day: ASX 200 closed 8998 vs its 50-day EMA 8858. `candidates` run once: 1978 scanned, 271 passed gates, 53 shortlisted, 2 passed (MPL, SUN); 14 failed rule 16 resistance (AMC closest again at 1.9R).
+- MPL skipped on debate (+0.65, no edge): at a 52w high with RSI 68 and fading volume, limit 1.2 ATR below, drift-neutral replays -0.05R. Calendar clear (HY results ~Feb, ex-div ~Mar), no halt or raising.
+- SUN skipped on debate (+0.88, no edge) and the skill's risk gate failed reward:risk (2.00R after costs); stop-first 53% in replays, FY27 premium growth outlook cut, storm season ahead. It would also have clashed with MPL (both Insurance, rule 6). Calendar clear (HY ~Feb), buy-back running.
+- Both edges rested on trend drift: when drift-neutral replays are near zero, the debate is right to call no edge. Not an error.
+- Shadows: BOQ filled at 11:06; ORG shadow stop moved to breakeven; NHF, MPL, AUB, CQR, RMD, SHL, FPH cancelled on the open filter after a gap-up; BWP no fill (traded through only before 11:00).
+- IOZ line $49,210; account +$790 ahead by holding cash (narrowing as the market recovers). Still not evidence of skill.
