@@ -95,3 +95,12 @@ Read this before every run. Newest at the bottom. Process errors carry a fix; ba
 - Both edges rested on trend drift: when drift-neutral replays are near zero, the debate is right to call no edge. Not an error.
 - Shadows: BOQ filled at 11:06; ORG shadow stop moved to breakeven; NHF, MPL, AUB, CQR, RMD, SHL, FPH cancelled on the open filter after a gap-up; BWP no fill (traded through only before 11:00).
 - IOZ line $49,210; account +$790 ahead by holding cash (narrowing as the market recovers). Still not evidence of skill.
+
+## 2026-12-02
+- No closed trades; nothing to tag. No pending orders were live.
+- Market filter (rule 11) open for a third day. `candidates` run once: 1978 scanned, 273 passed gates, 56 shortlisted, 2 passed (SUN, ANN); 12 failed rule 16 resistance (AMC 1.9R closest again), ASX and IAG failed the $2,200 size floor.
+- SUN skipped on debate again (+0.41, no edge): stop-first 52%, drift-neutral +0.035R, FY27 premium outlook cut, storm season. Calendar clear.
+- ANN skipped on debate (+0.47, no edge): stop-first 53%, drift-neutral -0.04R, RSI 66 at a 52w high. Calendar clear (HY ~mid-Feb), Nov AGM held FY27 guidance, buy-back running, no halt or raising.
+- Third day running the passing names are stretched leaders whose replay edge is all trend drift; the debate keeps calling no edge. Consistent, not an error. Watch whether the debate shadows (1 closed, -1.02R) keep confirming it.
+- Shadows: ANN (earlier shadow) hit target at 15:45; AUB and CIP filled at 11:00; TCL, CCP, AMC, MPL cancelled on the open filter; BWP no fill (before 11:00 only).
+- IOZ line $49,591; account +$409 ahead by holding cash (narrowing as the market recovers). Still not evidence of skill.
