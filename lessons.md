@@ -104,3 +104,11 @@ Read this before every run. Newest at the bottom. Process errors carry a fix; ba
 - Third day running the passing names are stretched leaders whose replay edge is all trend drift; the debate keeps calling no edge. Consistent, not an error. Watch whether the debate shadows (1 closed, -1.02R) keep confirming it.
 - Shadows: ANN (earlier shadow) hit target at 15:45; AUB and CIP filled at 11:00; TCL, CCP, AMC, MPL cancelled on the open filter; BWP no fill (before 11:00 only).
 - IOZ line $49,591; account +$409 ahead by holding cash (narrowing as the market recovers). Still not evidence of skill.
+
+## 2026-12-03
+- No closed trades; nothing to tag. No pending orders were live.
+- Market filter (rule 11) open for a fourth day: ASX 200 closed 9122 vs its 50-day EMA 8876. `candidates` run once: 1979 scanned, 271 passed gates, 54 shortlisted, 4 passed (ASX, IAG, ANN, SUN); 12 failed rule 16 resistance (CBA closest at 1.7R).
+- All four skipped on debate, no edge: ASX -0.12 (1.1 ATR above zone, RSI 67, drift-neutral +0.03R), IAG +0.35 (stop-first 54%, drift-neutral +0.013R, storm season), ANN -0.06 (drift-neutral -0.026R), SUN -0.24 (skill risk gate FAIL at 2.00R after costs). Calendars clear (ASX and IAG HY results ~mid-Feb, outside the 15-day window); no halts or raisings in news.py. IAG and SUN would also clash (both Insurance, rule 6).
+- Fourth day running: passing names are stretched leaders whose edge is all trend drift. Debate shadows (1 closed, -1.02R) will show whether that call is right; do not loosen anything before 10 closed.
+- Shadows: WOW time-stopped; SIG and TPG stopped (market-filter shadows now 6 closed, 33% win, avg +0.3R); 10 shadow orders cancelled on the open filter after a gap-up, BWP expired.
+- IOZ line $49,905; account +$95 ahead by holding cash, gap almost closed as the market recovers. Still not evidence of skill.

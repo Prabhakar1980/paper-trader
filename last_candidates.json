@@ -1,16 +1,194 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "candidates": [
+  {
+   "code": "ASX",
+   "status": "wait: price is 1.1 ATR above the zone, place a resting limit or alert",
+   "last_close": 68.76000213623047,
+   "entry_limit": 66.71,
+   "stop": 64.55,
+   "target": 71.03,
+   "risk_per_share": 2.16,
+   "stop_atr": 1.81,
+   "atr": 1.1926,
+   "qty": 41,
+   "value": 2735.11,
+   "risk_dollars": 99.97,
+   "drag_pct": 0.4,
+   "zone": {
+    "kind": "fair_value_gap",
+    "low": 65.94,
+    "high": 67.48,
+    "confluence": [
+     "fair_value_gap",
+     "ema20"
+    ]
+   },
+   "resistance": null,
+   "swing_low": 64.66999816894531,
+   "odds": {
+    "p_target_first": 0.3243,
+    "p_stop_first": 0.5057,
+    "expected_R": 0.227
+   },
+   "odds_neutral": {
+    "p_target_first": 0.27,
+    "p_stop_first": 0.5627,
+    "expected_R": 0.029
+   },
+   "scan": {
+    "score": 90,
+    "setup": "watch",
+    "price": 68.76,
+    "rsi": 67.4,
+    "atr_pct": 1.73,
+    "roc60_pct": 24.3,
+    "rs60_vs_index_pct": 20.9,
+    "dist_52w_high_pct": -1.2,
+    "vol_ratio": 0.68,
+    "turnover_aud": 45307937,
+    "trend": "bullish",
+    "parts": {
+     "trend": 35,
+     "momentum": 25,
+     "structure": 20,
+     "volume_liquidity": 10
+    },
+    "ticker": "ASX"
+   },
+   "notes": [
+    "stop widened to 1.0 ATR below entry so ordinary noise does not trigger it",
+    "no swing-high resistance above price in the lookback (price discovery), targets are R-multiples only"
+   ]
+  },
+  {
+   "code": "IAG",
+   "status": "wait: price is 0.2 ATR above the zone, place a resting limit or alert",
+   "last_close": 9.329999923706055,
+   "entry_limit": 9.26,
+   "stop": 8.97,
+   "target": 9.84,
+   "risk_per_share": 0.29,
+   "stop_atr": 1.55,
+   "atr": 0.1872,
+   "qty": 296,
+   "value": 2740.96,
+   "risk_dollars": 99.8,
+   "drag_pct": 0.4,
+   "zone": {
+    "kind": "fair_value_gap",
+    "low": 9.21,
+    "high": 9.3,
+    "confluence": [
+     "fair_value_gap"
+    ]
+   },
+   "resistance": null,
+   "swing_low": 9.050000190734863,
+   "odds": {
+    "p_target_first": 0.3362,
+    "p_stop_first": 0.5418,
+    "expected_R": 0.188
+   },
+   "odds_neutral": {
+    "p_target_first": 0.2816,
+    "p_stop_first": 0.5945,
+    "expected_R": 0.013
+   },
+   "scan": {
+    "score": 90,
+    "setup": "watch",
+    "price": 9.33,
+    "rsi": 62.8,
+    "atr_pct": 2.01,
+    "roc60_pct": 19.5,
+    "rs60_vs_index_pct": 16.0,
+    "dist_52w_high_pct": -1.9,
+    "vol_ratio": 1.19,
+    "turnover_aud": 56849284,
+    "trend": "bullish",
+    "parts": {
+     "trend": 35,
+     "momentum": 25,
+     "structure": 20,
+     "volume_liquidity": 10
+    },
+    "ticker": "IAG"
+   },
+   "notes": [
+    "stop widened to 1.0 ATR below entry so ordinary noise does not trigger it",
+    "no swing-high resistance above price in the lookback (price discovery), targets are R-multiples only"
+   ]
+  },
+  {
+   "code": "ANN",
+   "status": "active: price is inside the zone, use the limit",
+   "last_close": 47.79999923706055,
+   "entry_limit": 47.54,
+   "stop": 45.81,
+   "target": 51.0,
+   "risk_per_share": 1.73,
+   "stop_atr": 1.85,
+   "atr": 0.9336,
+   "qty": 51,
+   "value": 2424.54,
+   "risk_dollars": 99.74,
+   "drag_pct": 0.45,
+   "zone": {
+    "kind": "fair_value_gap",
+    "low": 47.38,
+    "high": 47.7,
+    "confluence": [
+     "fair_value_gap"
+    ]
+   },
+   "resistance": null,
+   "swing_low": 45.90999984741211,
+   "odds": {
+    "p_target_first": 0.2713,
+    "p_stop_first": 0.4501,
+    "expected_R": 0.282
+   },
+   "odds_neutral": {
+    "p_target_first": 0.1967,
+    "p_stop_first": 0.5516,
+    "expected_R": -0.026
+   },
+   "scan": {
+    "score": 90,
+    "setup": "watch",
+    "price": 47.8,
+    "rsi": 63.4,
+    "atr_pct": 1.95,
+    "roc60_pct": 15.7,
+    "rs60_vs_index_pct": 12.3,
+    "dist_52w_high_pct": -1.6,
+    "vol_ratio": 0.81,
+    "turnover_aud": 23889115,
+    "trend": "bullish",
+    "parts": {
+     "trend": 35,
+     "momentum": 25,
+     "structure": 20,
+     "volume_liquidity": 10
+    },
+    "ticker": "ANN"
+   },
+   "notes": [
+    "stop widened to 1.0 ATR below entry so ordinary noise does not trigger it",
+    "no swing-high resistance above price in the lookback (price discovery), targets are R-multiples only"
+   ]
+  },
   {
    "code": "SUN",
    "status": "wait: price is 1.0 ATR above the zone, place a resting limit or alert",
-   "last_close": 21.450000762939453,
+   "last_close": 21.459999084472656,
    "entry_limit": 20.89,
    "stop": 20.27,
    "target": 22.13,
    "risk_per_share": 0.62,
-   "stop_atr": 1.51,
-   "atr": 0.4113,
+   "stop_atr": 1.52,
+   "atr": 0.4091,
    "qty": 141,
    "value": 2945.49,
    "risk_dollars": 99.83,
@@ -20,32 +198,33 @@
     "low": 20.73,
     "high": 21.045,
     "confluence": [
-     "fair_value_gap"
+     "fair_value_gap",
+     "ema20"
     ]
    },
    "resistance": null,
    "swing_low": 20.520000457763672,
    "odds": {
-    "p_target_first": 0.3553,
-    "p_stop_first": 0.515,
-    "expected_R": 0.27
+    "p_target_first": 0.3536,
+    "p_stop_first": 0.5178,
+    "expected_R": 0.265
    },
    "odds_neutral": {
-    "p_target_first": 0.2848,
-    "p_stop_first": 0.5849,
-    "expected_R": 0.035
+    "p_target_first": 0.2811,
+    "p_stop_first": 0.5886,
+    "expected_R": 0.028
    },
    "scan": {
     "score": 90,
     "setup": "watch",
-    "price": 21.45,
-    "rsi": 65.9,
-    "atr_pct": 1.92,
-    "roc60_pct": 14.7,
-    "rs60_vs_index_pct": 13.0,
-    "dist_52w_high_pct": -0.8,
-    "vol_ratio": 1.08,
-    "turnover_aud": 63899810,
+    "price": 21.46,
+    "rsi": 66.0,
+    "atr_pct": 1.91,
+    "roc60_pct": 13.4,
+    "rs60_vs_index_pct": 10.0,
+    "dist_52w_high_pct": -1.1,
+    "vol_ratio": 0.7,
+    "turnover_aud": 62854330,
     "trend": "bullish",
     "parts": {
      "trend": 35,
@@ -54,65 +233,6 @@
      "volume_liquidity": 10
     },
     "ticker": "SUN"
-   },
-   "notes": [
-    "stop widened to 1.0 ATR below entry so ordinary noise does not trigger it",
-    "no swing-high resistance above price in the lookback (price discovery), targets are R-multiples only"
-   ]
-  },
-  {
-   "code": "ANN",
-   "status": "wait: price is 0.9 ATR above the zone, place a resting limit or alert",
-   "last_close": 48.060001373291016,
-   "entry_limit": 46.9,
-   "stop": 45.49,
-   "target": 49.72,
-   "risk_per_share": 1.41,
-   "stop_atr": 1.5,
-   "atr": 0.9377,
-   "qty": 62,
-   "value": 2907.8,
-   "risk_dollars": 99.04,
-   "drag_pct": 0.38,
-   "zone": {
-    "kind": "fair_value_gap",
-    "low": 46.58,
-    "high": 47.22,
-    "confluence": [
-     "fair_value_gap"
-    ]
-   },
-   "resistance": null,
-   "swing_low": 45.90999984741211,
-   "odds": {
-    "p_target_first": 0.3193,
-    "p_stop_first": 0.5261,
-    "expected_R": 0.25
-   },
-   "odds_neutral": {
-    "p_target_first": 0.2384,
-    "p_stop_first": 0.6126,
-    "expected_R": -0.039
-   },
-   "scan": {
-    "score": 90,
-    "setup": "watch",
-    "price": 48.06,
-    "rsi": 66.2,
-    "atr_pct": 1.95,
-    "roc60_pct": 14.4,
-    "rs60_vs_index_pct": 12.7,
-    "dist_52w_high_pct": -0.7,
-    "vol_ratio": 1.06,
-    "turnover_aud": 25191509,
-    "trend": "bullish",
-    "parts": {
-     "trend": 35,
-     "momentum": 25,
-     "structure": 20,
-     "volume_liquidity": 10
-    },
-    "ticker": "ANN"
    },
    "notes": [
     "stop widened to 1.0 ATR below entry so ordinary noise does not trigger it",
