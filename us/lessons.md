@@ -45,3 +45,9 @@ Read this before every US run, together with ../lessons.md (the ASX lessons appl
 - Market filter (rule 11) shut for a seventh session: S&P 500 fell to 7297.1, below its 50-day EMA 7486.2 (7183 → 7298 → 7345 → 7404 → 7401 → 7406 → 7297; the recovery reversed, gap to EMA widened from 88 to 189 points). `candidates` run once; none reviewed, no orders placed. 8 gate-shut names (AEE, ROP, PG, MCK, NDAQ, GILD, MA, V) went to the shadow journal.
 - Shadows: COR, AEE, ROP, PG, STE, NDAQ, GILD, MA, V cancelled on the open filter after a gap-up; COST and AIZ stops moved to breakeven. 19 market-filter shadows live, none closed, so no conclusion.
 - SPY line US$50,794 (down 1.5% on the day); account US$794 behind by holding cash, the gap halved as the index fell. Not evidence either way; the filter is a fixed rule.
+
+## 2026-12-07
+- No closed trades; nothing to tag. No positions, no pending orders.
+- Market filter (rule 11) shut for an eighth session: S&P 500 fell again to 7222.5, below its 50-day EMA 7475.8 (… 7406 → 7297 → 7223; gap to EMA widened from 189 to 253 points). `candidates` run once; none reviewed, no orders placed. 8 gate-shut names (DRI, ICE, AEE, CNP, MTD, EW, NDAQ, MCK) went to the shadow journal.
+- Shadows: AEE, ROP, PG, MCK, NDAQ, GILD, MA, V cancelled on the open filter after a gap-up; BRK.B stop moved to breakeven. 19 market-filter shadows live (11 positions, 8 orders), none closed, so no conclusion.
+- SPY line US$50,310; account US$310 behind by holding cash, the gap narrowing as the index falls. Not evidence either way; the filter is a fixed rule.
