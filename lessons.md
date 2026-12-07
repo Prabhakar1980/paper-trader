@@ -120,3 +120,11 @@ Read this before every run. Newest at the bottom. Process errors carry a fix; ba
 - Fifth day of stretched leaders whose replay edge is all trend drift. Debate shadows (1 closed, -1.02R; ANN added today) will test that call; no loosening before 10 closed.
 - Shadows: DXS filled at 11:00; AUB shadow stop moved to breakeven; CCP, MPL, SGH, ANZ, AIA, ANN cancelled on the open filter after a gap-up; TLC and IAG no fill (before 11:00 only).
 - IOZ line $50,095; account now $95 behind by holding cash, the first time below the benchmark. Expected in a steady rally while nothing passes; not a reason to relax the debate.
+
+## 2026-12-07
+- No closed trades; nothing to tag. No pending orders were live.
+- Market filter (rule 11) open for a sixth day. `candidates` run once: 1978 scanned, 270 passed gates, 61 shortlisted, 5 passed (ANN, IAG, ORG, SUN, MVW); 11 failed rule 16 resistance (AMC 1.6R closest).
+- All five skipped on debate, no edge: ANN -0.24 (drift-neutral -0.049R), IAG -0.41 (drift-neutral +0.008R, ACCC/RAC WA headline risk), ORG -0.24 (new name; drift-neutral +0.019R, stop-first 61%, 1.3 ATR above zone; HY results ~mid-Feb, ex-div ~Mar, clear), SUN -0.41 (skill risk gate FAIL), MVW -0.50 (ETF, risk gate FAIL). news.py flagged no halts or raisings.
+- Sixth day of stretched leaders whose replay edge is all trend drift. Debate shadows 1 closed (-1.02R), 3 live; no loosening before 10 closed.
+- Shadows: AIA and WOW filled after 11:00; INA gap-stopped; ALL shadow stop moved to breakeven; 11 shadow orders cancelled on the open filter after a gap-up (market-filter shadows now 7 closed, 29% win, avg -0.01R).
+- IOZ line $50,041; account $41 behind by holding cash. Not a reason to relax the debate.

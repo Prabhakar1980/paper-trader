@@ -145,6 +145,14 @@
    "positions": 0,
    "orders": 0,
    "benchmark": 50095.39
+  },
+  {
+   "date": "2026-12-07",
+   "equity": 50000.0,
+   "cash": 50000.0,
+   "positions": 0,
+   "orders": 0,
+   "benchmark": 50040.89
   }
  ],
  "positions": [],
@@ -215,7 +223,7 @@
    "cancel_date": "2026-11-13"
   }
  ],
- "last_processed": "2026-12-04",
+ "last_processed": "2026-12-07",
  "halted": false,
  "halt_reason": null,
  "breaches": [],
@@ -224,249 +232,211 @@
  "shadow": {
   "orders": [
    {
-    "id": "S0141",
-    "code": "TCL",
-    "qty": 211,
-    "limit": 14.91,
-    "stop": 14.5,
-    "target": 15.73,
-    "atr": 0.2726,
+    "id": "S0160",
+    "code": "CCP",
+    "qty": 134,
+    "limit": 15.48,
+    "stop": 14.83,
+    "target": 16.78,
+    "atr": 0.3427,
     "sector": "",
-    "placed": "2026-12-03",
-    "days_live": 1,
-    "thesis": "resistance 15.270 leaves 0.9R (< 2.0R)",
+    "placed": "2026-12-07",
+    "days_live": 0,
+    "thesis": "resistance 15.870 leaves 0.6R (< 2.0R)",
     "review": {
      "category": "resistance",
-     "why": "resistance 15.270 leaves 0.9R (< 2.0R)",
-     "expected_R": -0.027,
+     "why": "resistance 15.870 leaves 0.6R (< 2.0R)",
+     "expected_R": 0.225,
      "score": 95
     }
    },
    {
-    "id": "S0143",
-    "code": "TLC",
-    "qty": 523,
-    "limit": 5.51,
-    "stop": 5.35,
-    "target": 5.83,
-    "atr": 0.1027,
+    "id": "S0161",
+    "code": "TPG",
+    "qty": 423,
+    "limit": 4.21,
+    "stop": 4.01,
+    "target": 4.61,
+    "atr": 0.1002,
     "sector": "",
-    "placed": "2026-12-03",
-    "days_live": 1,
-    "thesis": "resistance 5.570 leaves 0.4R (< 2.0R)",
-    "review": {
-     "category": "resistance",
-     "why": "resistance 5.570 leaves 0.4R (< 2.0R)",
-     "expected_R": 0.057,
-     "score": 90
-    }
-   },
-   {
-    "id": "S0148",
-    "code": "IAG",
-    "qty": 296,
-    "limit": 9.26,
-    "stop": 8.97,
-    "target": 9.84,
-    "atr": 0.1872,
-    "sector": "",
-    "placed": "2026-12-03",
-    "days_live": 1,
-    "thesis": "debate +0.35 no edge: stop-first 54%, drift-neutral +0.013R, storm season, peer SUN outlook cut. Calendar clear (HY ~mid-Feb), no halt/raising",
-    "review": {
-     "category": "debate",
-     "why": "debate +0.35 no edge: stop-first 54%, drift-neutral +0.013R, storm season, peer SUN outlook cut. Calendar clear (HY ~mid-Feb), no halt/raising",
-     "expected_R": 0.188,
-     "score": 90
-    }
-   },
-   {
-    "id": "S0150",
-    "code": "AIA",
-    "qty": 404,
-    "limit": 7.47,
-    "stop": 7.26,
-    "target": 7.89,
-    "atr": 0.1372,
-    "sector": "",
-    "placed": "2026-12-04",
+    "placed": "2026-12-07",
     "days_live": 0,
-    "thesis": "resistance 7.560 leaves 0.4R (< 2.0R)",
+    "thesis": "resistance 4.250 leaves 0.2R (< 2.0R)",
     "review": {
      "category": "resistance",
-     "why": "resistance 7.560 leaves 0.4R (< 2.0R)",
-     "expected_R": 0.085,
+     "why": "resistance 4.250 leaves 0.2R (< 2.0R)",
+     "expected_R": 0.089,
      "score": 95
     }
    },
    {
-    "id": "S0151",
-    "code": "WOW",
-    "qty": 71,
-    "limit": 41.77,
-    "stop": 40.53,
-    "target": 44.25,
-    "atr": 0.8224,
-    "sector": "",
-    "placed": "2026-12-04",
-    "days_live": 0,
-    "thesis": "resistance 42.730 leaves 0.8R (< 2.0R)",
-    "review": {
-     "category": "resistance",
-     "why": "resistance 42.730 leaves 0.8R (< 2.0R)",
-     "expected_R": 0.318,
-     "score": 95
-    }
-   },
-   {
-    "id": "S0152",
-    "code": "MPL",
-    "qty": 468,
-    "limit": 5.35,
-    "stop": 5.17,
-    "target": 5.71,
-    "atr": 0.1026,
-    "sector": "",
-    "placed": "2026-12-04",
-    "days_live": 0,
-    "thesis": "resistance 5.470 leaves 0.7R (< 2.0R)",
-    "review": {
-     "category": "resistance",
-     "why": "resistance 5.470 leaves 0.7R (< 2.0R)",
-     "expected_R": 0.146,
-     "score": 90
-    }
-   },
-   {
-    "id": "S0153",
+    "id": "S0162",
     "code": "RMD",
-    "qty": 84,
-    "limit": 35.45,
-    "stop": 34.41,
+    "qty": 86,
+    "limit": 35.49,
+    "stop": 34.47,
     "target": 37.53,
-    "atr": 0.6916,
+    "atr": 0.6779,
     "sector": "",
-    "placed": "2026-12-04",
+    "placed": "2026-12-07",
     "days_live": 0,
     "thesis": "resistance 36.200 leaves 0.7R (< 2.0R)",
     "review": {
      "category": "resistance",
      "why": "resistance 36.200 leaves 0.7R (< 2.0R)",
-     "expected_R": 0.034,
+     "expected_R": 0.035,
      "score": 90
     }
    },
    {
-    "id": "S0154",
+    "id": "S0163",
+    "code": "MPL",
+    "qty": 494,
+    "limit": 5.35,
+    "stop": 5.18,
+    "target": 5.69,
+    "atr": 0.0988,
+    "sector": "",
+    "placed": "2026-12-07",
+    "days_live": 0,
+    "thesis": "resistance 5.470 leaves 0.7R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 5.470 leaves 0.7R (< 2.0R)",
+     "expected_R": 0.125,
+     "score": 90
+    }
+   },
+   {
+    "id": "S0164",
     "code": "AMC",
     "qty": 48,
     "limit": 66.19,
-    "stop": 64.35,
-    "target": 69.87,
-    "atr": 1.2246,
+    "stop": 64.36,
+    "target": 69.85,
+    "atr": 1.215,
     "sector": "",
-    "placed": "2026-12-04",
+    "placed": "2026-12-07",
     "days_live": 0,
-    "thesis": "resistance 67.840 leaves 0.9R (< 2.0R)",
+    "thesis": "resistance 69.070 leaves 1.6R (< 2.0R)",
     "review": {
      "category": "resistance",
-     "why": "resistance 67.840 leaves 0.9R (< 2.0R)",
-     "expected_R": 0.069,
+     "why": "resistance 69.070 leaves 1.6R (< 2.0R)",
+     "expected_R": 0.099,
      "score": 90
     }
    },
    {
-    "id": "S0155",
-    "code": "CCP",
-    "qty": 141,
-    "limit": 15.45,
-    "stop": 14.83,
-    "target": 16.69,
-    "atr": 0.3421,
+    "id": "S0165",
+    "code": "BSL",
+    "qty": 68,
+    "limit": 33.33,
+    "stop": 32.05,
+    "target": 35.89,
+    "atr": 0.8501,
     "sector": "",
-    "placed": "2026-12-04",
+    "placed": "2026-12-07",
     "days_live": 0,
-    "thesis": "resistance 15.870 leaves 0.7R (< 2.0R)",
+    "thesis": "resistance 35.260 leaves 1.5R (< 2.0R)",
     "review": {
      "category": "resistance",
-     "why": "resistance 15.870 leaves 0.7R (< 2.0R)",
-     "expected_R": 0.194,
+     "why": "resistance 35.260 leaves 1.5R (< 2.0R)",
+     "expected_R": 0.294,
      "score": 90
     }
    },
    {
-    "id": "S0156",
-    "code": "ANZ",
-    "qty": 71,
-    "limit": 40.38,
-    "stop": 39.14,
-    "target": 42.86,
-    "atr": 0.8084,
+    "id": "S0166",
+    "code": "TCL",
+    "qty": 211,
+    "limit": 14.94,
+    "stop": 14.53,
+    "target": 15.76,
+    "atr": 0.2729,
     "sector": "",
-    "placed": "2026-12-04",
+    "placed": "2026-12-07",
     "days_live": 0,
-    "thesis": "resistance 41.330 leaves 0.8R (< 2.0R)",
+    "thesis": "resistance 15.390 leaves 1.1R (< 2.0R)",
     "review": {
      "category": "resistance",
-     "why": "resistance 41.330 leaves 0.8R (< 2.0R)",
-     "expected_R": 0.109,
+     "why": "resistance 15.390 leaves 1.1R (< 2.0R)",
+     "expected_R": 0.027,
      "score": 90
     }
    },
    {
-    "id": "S0157",
+    "id": "S0167",
     "code": "JHX",
-    "qty": 55,
-    "limit": 41.58,
-    "stop": 39.99,
-    "target": 44.76,
-    "atr": 1.0535,
+    "qty": 58,
+    "limit": 41.69,
+    "stop": 40.17,
+    "target": 44.73,
+    "atr": 1.0125,
     "sector": "",
-    "placed": "2026-12-04",
+    "placed": "2026-12-07",
     "days_live": 0,
     "thesis": "resistance 43.140 leaves 1.0R (< 2.0R)",
     "review": {
      "category": "resistance",
      "why": "resistance 43.140 leaves 1.0R (< 2.0R)",
-     "expected_R": 0.222,
+     "expected_R": 0.224,
      "score": 90
     }
    },
    {
-    "id": "S0158",
+    "id": "S0168",
     "code": "ANN",
     "qty": 51,
     "limit": 47.54,
     "stop": 45.81,
     "target": 51.0,
-    "atr": 0.9269,
+    "atr": 0.9057,
     "sector": "",
-    "placed": "2026-12-04",
+    "placed": "2026-12-07",
     "days_live": 0,
-    "thesis": "debate +0.29 no edge: drift-neutral -0.043R, target-first 26%, shares slipped on held FY27 outlook. Calendar clear (HY ~mid-Feb), no halt/raising",
+    "thesis": "debate -0.24 no edge: drift-neutral -0.049R, stop-first 56%, RSI 67, 0.8 ATR above zone; calendar clear (HY mid-Feb), no halt/raising",
     "review": {
      "category": "debate",
-     "why": "debate +0.29 no edge: drift-neutral -0.043R, target-first 26%, shares slipped on held FY27 outlook. Calendar clear (HY ~mid-Feb), no halt/raising",
-     "expected_R": 0.267,
+     "why": "debate -0.24 no edge: drift-neutral -0.049R, stop-first 56%, RSI 67, 0.8 ATR above zone; calendar clear (HY mid-Feb), no halt/raising",
+     "expected_R": 0.268,
      "score": 90
     }
    },
    {
-    "id": "S0159",
+    "id": "S0169",
+    "code": "IAG",
+    "qty": 269,
+    "limit": 9.26,
+    "stop": 8.94,
+    "target": 9.9,
+    "atr": 0.2078,
+    "sector": "",
+    "placed": "2026-12-07",
+    "days_live": 0,
+    "thesis": "debate -0.41 no edge: drift-neutral +0.008R, stop-first 57%, RAC WA/ACCC headline risk, storm season; calendar clear",
+    "review": {
+     "category": "debate",
+     "why": "debate -0.41 no edge: drift-neutral +0.008R, stop-first 57%, RAC WA/ACCC headline risk, storm season; calendar clear",
+     "expected_R": 0.207,
+     "score": 90
+    }
+   },
+   {
+    "id": "S0170",
     "code": "MVW",
     "qty": 57,
     "limit": 40.77,
     "stop": 39.23,
     "target": 43.85,
-    "atr": 0.4444,
+    "atr": 0.4269,
     "sector": "",
-    "placed": "2026-12-04",
+    "placed": "2026-12-07",
     "days_live": 0,
-    "thesis": "debate +0.17 no edge; skill risk gate FAIL; target-first 4% (mostly time stops), drift-neutral +0.012R; Jan distribution ex-date likely inside the 15-day window (ETF)",
+    "thesis": "debate -0.50 no edge (ETF): drift-neutral 0.0R, target-first 3%; risk gate FAIL; Jan distribution ex-date likely in window",
     "review": {
      "category": "debate",
-     "why": "debate +0.17 no edge; skill risk gate FAIL; target-first 4% (mostly time stops), drift-neutral +0.012R; Jan distribution ex-date likely inside the 15-day window (ETF)",
-     "expected_R": 0.123,
+     "why": "debate -0.50 no edge (ETF): drift-neutral 0.0R, target-first 3%; risk gate FAIL; Jan distribution ex-date likely in window",
+     "expected_R": 0.11,
      "score": 90
     }
    }
@@ -493,11 +463,11 @@
     "entry_resolution": "1m",
     "init_stop": 45.5,
     "init_risk_per_share": 2.38,
-    "bars_held": 13,
+    "bars_held": 14,
     "mfe": 49.34000015258789,
     "mae": 45.91999816894531,
     "be_moved": false,
-    "last_close": 48.90999984741211
+    "last_close": 48.81999969482422
    },
    {
     "id": "S0039",
@@ -520,11 +490,11 @@
     "entry_resolution": "1m",
     "init_stop": 19.1,
     "init_risk_per_share": 1.42,
-    "bars_held": 13,
+    "bars_held": 14,
     "mfe": 21.8799991607666,
     "mae": 20.3700008392334,
     "be_moved": false,
-    "last_close": 21.6200008392334
+    "last_close": 21.600000381469727
    },
    {
     "id": "S0053",
@@ -547,38 +517,11 @@
     "entry_resolution": "1m",
     "init_stop": 163.13,
     "init_risk_per_share": 3.195,
-    "bars_held": 9,
+    "bars_held": 10,
     "mfe": 176.74000549316406,
     "mae": 166.14999389648438,
     "be_moved": true,
-    "last_close": 176.74000549316406
-   },
-   {
-    "id": "S0067",
-    "code": "INA",
-    "qty": 423,
-    "stop": 4.92,
-    "target": 5.52,
-    "atr": 0.128,
-    "sector": "",
-    "thesis": "gate: market filter: ASX 200 8592.6 below its 50-day EMA 8877.0",
-    "review": {
-     "category": "gate: market filter",
-     "why": "gate: market filter: ASX 200 8592.6 below its 50-day EMA 8877.0",
-     "expected_R": 0.066,
-     "score": 90
-    },
-    "entry": 5.105,
-    "entry_date": "2026-11-23",
-    "entry_time": "13:26",
-    "entry_resolution": "1m",
-    "init_stop": 4.92,
-    "init_risk_per_share": 0.185,
-    "bars_held": 9,
-    "mfe": 5.320000171661377,
-    "mae": 5.090000152587891,
-    "be_moved": false,
-    "last_close": 5.269999980926514
+    "last_close": 173.5
    },
    {
     "id": "S0070",
@@ -601,11 +544,11 @@
     "entry_resolution": "1m",
     "init_stop": 4.8,
     "init_risk_per_share": 0.175,
-    "bars_held": 9,
+    "bars_held": 10,
     "mfe": 5.184999942779541,
     "mae": 4.925000190734863,
     "be_moved": false,
-    "last_close": 5.0
+    "last_close": 4.980000019073486
    },
    {
     "id": "S0078",
@@ -628,8 +571,8 @@
     "entry_resolution": "1m",
     "init_stop": 10.96,
     "init_risk_per_share": 0.28,
-    "bars_held": 8,
-    "mfe": 11.539999961853027,
+    "bars_held": 9,
+    "mfe": 11.600000381469727,
     "mae": 11.045000076293945,
     "be_moved": false,
     "last_close": 11.539999961853027
@@ -655,17 +598,17 @@
     "entry_resolution": "1m",
     "init_stop": 71.12,
     "init_risk_per_share": 0.97,
-    "bars_held": 7,
+    "bars_held": 8,
     "mfe": 74.58999633789062,
     "mae": 71.73999786376953,
     "be_moved": true,
-    "last_close": 73.95999908447266
+    "last_close": 73.5999984741211
    },
    {
     "id": "S0090",
     "code": "ALL",
     "qty": 39,
-    "stop": 62.35,
+    "stop": 64.86,
     "target": 69.01,
     "atr": 1.478,
     "sector": "",
@@ -682,11 +625,11 @@
     "entry_resolution": "1m",
     "init_stop": 62.35,
     "init_risk_per_share": 2.22,
-    "bars_held": 7,
-    "mfe": 67.79000091552734,
+    "bars_held": 8,
+    "mfe": 68.02999877929688,
     "mae": 64.31999969482422,
-    "be_moved": false,
-    "last_close": 67.43000030517578
+    "be_moved": true,
+    "last_close": 67.88999938964844
    },
    {
     "id": "S0093",
@@ -709,11 +652,11 @@
     "entry_resolution": "1m",
     "init_stop": 64.54,
     "init_risk_per_share": 2.715,
-    "bars_held": 6,
-    "mfe": 69.62000274658203,
+    "bars_held": 7,
+    "mfe": 69.97000122070312,
     "mae": 66.61499786376953,
     "be_moved": false,
-    "last_close": 68.7699966430664
+    "last_close": 69.29000091552734
    },
    {
     "id": "S0111",
@@ -736,11 +679,11 @@
     "entry_resolution": "1m",
     "init_stop": 11.99,
     "init_risk_per_share": 0.25,
-    "bars_held": 4,
-    "mfe": 12.84000015258789,
+    "bars_held": 5,
+    "mfe": 12.890000343322754,
     "mae": 12.194999694824219,
     "be_moved": true,
-    "last_close": 12.819999694824219
+    "last_close": 12.859999656677246
    },
    {
     "id": "S0119",
@@ -763,11 +706,11 @@
     "entry_resolution": "1m",
     "init_stop": 6.91,
     "init_risk_per_share": 0.25,
-    "bars_held": 3,
+    "bars_held": 4,
     "mfe": 7.409999847412109,
     "mae": 7.110000133514404,
     "be_moved": false,
-    "last_close": 7.400000095367432
+    "last_close": 7.300000190734863
    },
    {
     "id": "S0125",
@@ -790,11 +733,11 @@
     "entry_resolution": "1m",
     "init_stop": 30.9,
     "init_risk_per_share": 1.09,
-    "bars_held": 2,
-    "mfe": 33.650001525878906,
+    "bars_held": 3,
+    "mfe": 33.744998931884766,
     "mae": 31.8700008392334,
     "be_moved": true,
-    "last_close": 33.560001373291016
+    "last_close": 33.09000015258789
    },
    {
     "id": "S0132",
@@ -817,11 +760,11 @@
     "entry_resolution": "1m",
     "init_stop": 2.91,
     "init_risk_per_share": 0.05,
-    "bars_held": 2,
-    "mfe": 2.990000009536743,
+    "bars_held": 3,
+    "mfe": 2.994999885559082,
     "mae": 2.950000047683716,
     "be_moved": false,
-    "last_close": 2.990000009536743
+    "last_close": 2.9700000286102295
    },
    {
     "id": "S0146",
@@ -844,9 +787,62 @@
     "entry_resolution": "1m",
     "init_stop": 6.02,
     "init_risk_per_share": 0.2,
-    "bars_held": 0,
+    "bars_held": 1,
     "mfe": 6.260000228881836,
-    "mae": 6.184999942779541,
+    "mae": 6.170000076293945,
+    "be_moved": false,
+    "last_close": 6.170000076293945
+   },
+   {
+    "id": "S0150",
+    "code": "AIA",
+    "qty": 404,
+    "stop": 7.26,
+    "target": 7.89,
+    "atr": 0.1372,
+    "sector": "",
+    "thesis": "resistance 7.560 leaves 0.4R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 7.560 leaves 0.4R (< 2.0R)",
+     "expected_R": 0.085,
+     "score": 95
+    },
+    "entry": 7.465,
+    "entry_date": "2026-12-07",
+    "entry_time": "13:36",
+    "entry_resolution": "1m",
+    "init_stop": 7.26,
+    "init_risk_per_share": 0.205,
+    "bars_held": 0,
+    "mfe": 7.46999979019165,
+    "mae": 7.409999847412109,
+    "be_moved": false
+   },
+   {
+    "id": "S0151",
+    "code": "WOW",
+    "qty": 71,
+    "stop": 40.53,
+    "target": 44.25,
+    "atr": 0.8224,
+    "sector": "",
+    "thesis": "resistance 42.730 leaves 0.8R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 42.730 leaves 0.8R (< 2.0R)",
+     "expected_R": 0.318,
+     "score": 95
+    },
+    "entry": 41.77,
+    "entry_date": "2026-12-07",
+    "entry_time": "13:13",
+    "entry_resolution": "1m",
+    "init_stop": 40.53,
+    "init_risk_per_share": 1.24,
+    "bars_held": 0,
+    "mfe": 42.099998474121094,
+    "mae": 41.720001220703125,
     "be_moved": false
    }
   ],
@@ -1288,6 +1284,41 @@
     "exit_time": "12:26",
     "exit_resolution": "1m bars: stop reached first at 12:26",
     "R": -1.08
+   },
+   {
+    "id": "S0067",
+    "code": "INA",
+    "qty": 423,
+    "stop": 4.92,
+    "target": 5.52,
+    "atr": 0.128,
+    "sector": "",
+    "thesis": "gate: market filter: ASX 200 8592.6 below its 50-day EMA 8877.0",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: ASX 200 8592.6 below its 50-day EMA 8877.0",
+     "expected_R": 0.066,
+     "score": 90
+    },
+    "entry": 5.105,
+    "entry_date": "2026-11-23",
+    "entry_time": "13:26",
+    "entry_resolution": "1m",
+    "init_stop": 4.92,
+    "init_risk_per_share": 0.185,
+    "bars_held": 10,
+    "mfe": 5.320000171661377,
+    "mae": 4.300000190734863,
+    "be_moved": false,
+    "last_close": 5.269999980926514,
+    "exit_date": "2026-12-07",
+    "exit": 4.75,
+    "reason": "gap through stop",
+    "pnl": -161.17,
+    "exit_time": "open",
+    "exit_resolution": "opened below the stop",
+    "R": -1.92,
+    "breach": "lost 161.17 (limit 100) via gap through stop"
    }
   ],
   "cancelled": [
@@ -3726,9 +3757,240 @@
     },
     "cancel_reason": "opened 48.100, more than 0.5 ATR above the limit",
     "cancel_date": "2026-12-04"
+   },
+   {
+    "id": "S0141",
+    "code": "TCL",
+    "qty": 211,
+    "limit": 14.91,
+    "stop": 14.5,
+    "target": 15.73,
+    "atr": 0.2726,
+    "sector": "",
+    "placed": "2026-12-03",
+    "days_live": 2,
+    "thesis": "resistance 15.270 leaves 0.9R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 15.270 leaves 0.9R (< 2.0R)",
+     "expected_R": -0.027,
+     "score": 95
+    },
+    "cancel_reason": "opened 15.350, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-12-07"
+   },
+   {
+    "id": "S0143",
+    "code": "TLC",
+    "qty": 523,
+    "limit": 5.51,
+    "stop": 5.35,
+    "target": 5.83,
+    "atr": 0.1027,
+    "sector": "",
+    "placed": "2026-12-03",
+    "days_live": 2,
+    "thesis": "resistance 5.570 leaves 0.4R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 5.570 leaves 0.4R (< 2.0R)",
+     "expected_R": 0.057,
+     "score": 90
+    },
+    "cancel_reason": "opened 5.650, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-12-07"
+   },
+   {
+    "id": "S0148",
+    "code": "IAG",
+    "qty": 296,
+    "limit": 9.26,
+    "stop": 8.97,
+    "target": 9.84,
+    "atr": 0.1872,
+    "sector": "",
+    "placed": "2026-12-03",
+    "days_live": 2,
+    "thesis": "debate +0.35 no edge: stop-first 54%, drift-neutral +0.013R, storm season, peer SUN outlook cut. Calendar clear (HY ~mid-Feb), no halt/raising",
+    "review": {
+     "category": "debate",
+     "why": "debate +0.35 no edge: stop-first 54%, drift-neutral +0.013R, storm season, peer SUN outlook cut. Calendar clear (HY ~mid-Feb), no halt/raising",
+     "expected_R": 0.188,
+     "score": 90
+    },
+    "cancel_reason": "opened 9.530, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-12-07"
+   },
+   {
+    "id": "S0152",
+    "code": "MPL",
+    "qty": 468,
+    "limit": 5.35,
+    "stop": 5.17,
+    "target": 5.71,
+    "atr": 0.1026,
+    "sector": "",
+    "placed": "2026-12-04",
+    "days_live": 1,
+    "thesis": "resistance 5.470 leaves 0.7R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 5.470 leaves 0.7R (< 2.0R)",
+     "expected_R": 0.146,
+     "score": 90
+    },
+    "cancel_reason": "opened 5.470, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-12-07"
+   },
+   {
+    "id": "S0153",
+    "code": "RMD",
+    "qty": 84,
+    "limit": 35.45,
+    "stop": 34.41,
+    "target": 37.53,
+    "atr": 0.6916,
+    "sector": "",
+    "placed": "2026-12-04",
+    "days_live": 1,
+    "thesis": "resistance 36.200 leaves 0.7R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 36.200 leaves 0.7R (< 2.0R)",
+     "expected_R": 0.034,
+     "score": 90
+    },
+    "cancel_reason": "opened 36.050, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-12-07"
+   },
+   {
+    "id": "S0154",
+    "code": "AMC",
+    "qty": 48,
+    "limit": 66.19,
+    "stop": 64.35,
+    "target": 69.87,
+    "atr": 1.2246,
+    "sector": "",
+    "placed": "2026-12-04",
+    "days_live": 1,
+    "thesis": "resistance 67.840 leaves 0.9R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 67.840 leaves 0.9R (< 2.0R)",
+     "expected_R": 0.069,
+     "score": 90
+    },
+    "cancel_reason": "opened 68.500, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-12-07"
+   },
+   {
+    "id": "S0155",
+    "code": "CCP",
+    "qty": 141,
+    "limit": 15.45,
+    "stop": 14.83,
+    "target": 16.69,
+    "atr": 0.3421,
+    "sector": "",
+    "placed": "2026-12-04",
+    "days_live": 1,
+    "thesis": "resistance 15.870 leaves 0.7R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 15.870 leaves 0.7R (< 2.0R)",
+     "expected_R": 0.194,
+     "score": 90
+    },
+    "cancel_reason": "opened 15.630, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-12-07"
+   },
+   {
+    "id": "S0156",
+    "code": "ANZ",
+    "qty": 71,
+    "limit": 40.38,
+    "stop": 39.14,
+    "target": 42.86,
+    "atr": 0.8084,
+    "sector": "",
+    "placed": "2026-12-04",
+    "days_live": 1,
+    "thesis": "resistance 41.330 leaves 0.8R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 41.330 leaves 0.8R (< 2.0R)",
+     "expected_R": 0.109,
+     "score": 90
+    },
+    "cancel_reason": "opened 40.840, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-12-07"
+   },
+   {
+    "id": "S0157",
+    "code": "JHX",
+    "qty": 55,
+    "limit": 41.58,
+    "stop": 39.99,
+    "target": 44.76,
+    "atr": 1.0535,
+    "sector": "",
+    "placed": "2026-12-04",
+    "days_live": 1,
+    "thesis": "resistance 43.140 leaves 1.0R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 43.140 leaves 1.0R (< 2.0R)",
+     "expected_R": 0.222,
+     "score": 90
+    },
+    "cancel_reason": "opened 42.880, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-12-07"
+   },
+   {
+    "id": "S0158",
+    "code": "ANN",
+    "qty": 51,
+    "limit": 47.54,
+    "stop": 45.81,
+    "target": 51.0,
+    "atr": 0.9269,
+    "sector": "",
+    "placed": "2026-12-04",
+    "days_live": 1,
+    "thesis": "debate +0.29 no edge: drift-neutral -0.043R, target-first 26%, shares slipped on held FY27 outlook. Calendar clear (HY ~mid-Feb), no halt/raising",
+    "review": {
+     "category": "debate",
+     "why": "debate +0.29 no edge: drift-neutral -0.043R, target-first 26%, shares slipped on held FY27 outlook. Calendar clear (HY ~mid-Feb), no halt/raising",
+     "expected_R": 0.267,
+     "score": 90
+    },
+    "cancel_reason": "opened 48.090, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-12-07"
+   },
+   {
+    "id": "S0159",
+    "code": "MVW",
+    "qty": 57,
+    "limit": 40.77,
+    "stop": 39.23,
+    "target": 43.85,
+    "atr": 0.4444,
+    "sector": "",
+    "placed": "2026-12-04",
+    "days_live": 1,
+    "thesis": "debate +0.17 no edge; skill risk gate FAIL; target-first 4% (mostly time stops), drift-neutral +0.012R; Jan distribution ex-date likely inside the 15-day window (ETF)",
+    "review": {
+     "category": "debate",
+     "why": "debate +0.17 no edge; skill risk gate FAIL; target-first 4% (mostly time stops), drift-neutral +0.012R; Jan distribution ex-date likely inside the 15-day window (ETF)",
+     "expected_R": 0.123,
+     "score": 90
+    },
+    "cancel_reason": "opened 41.260, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-12-07"
    }
   ],
-  "next_id": 160
+  "next_id": 171
  },
  "benchmark": {
   "code": "IOZ",
