@@ -128,3 +128,12 @@ Read this before every run. Newest at the bottom. Process errors carry a fix; ba
 - Sixth day of stretched leaders whose replay edge is all trend drift. Debate shadows 1 closed (-1.02R), 3 live; no loosening before 10 closed.
 - Shadows: AIA and WOW filled after 11:00; INA gap-stopped; ALL shadow stop moved to breakeven; 11 shadow orders cancelled on the open filter after a gap-up (market-filter shadows now 7 closed, 29% win, avg -0.01R).
 - IOZ line $50,041; account $41 behind by holding cash. Not a reason to relax the debate.
+
+## 2026-12-08
+- No closed trades; nothing to tag. No pending orders were live.
+- Market filter (rule 11) open for a seventh day. `candidates` run once: 1979 scanned, 267 passed gates, 58 shortlisted, 3 passed (ANN, IAG, MVW); 13 failed rule 16 resistance (TPG 1.3R closest).
+- ANN skipped on debate (-0.41, no edge): stop-first 46%, drift-neutral -0.038R, RSI 69. IAG skipped on debate (-0.24, no edge): stop-first 52%, drift-neutral +0.010R, ACCC/RAC WA headline risk. Both calendars clear (HY results ~mid-Feb), no halts or raisings in news.py.
+- MVW skipped on calendar: the ETF's January distribution ex-date (usually first days of January) falls inside a 15-day holding window from here; also target-first only 4%. Logged as calendar rather than debate this time.
+- Seventh day of stretched leaders whose replay edge is all trend drift. Debate shadows 1 closed (-1.02R), 2 live; no loosening before 10 closed.
+- Shadows: TPG and JHX filled at 11:00; ORG shadow hit target (market-filter shadows now 8 closed, 38% win, avg +0.33R); WOW stopped; SOL and SUN time-stopped; 9 shadow orders cancelled on the open filter after a gap-up.
+- IOZ line $50,000; account level with the benchmark (IOZ slipped back to its start price). Still not evidence of skill.
