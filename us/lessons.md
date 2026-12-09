@@ -57,3 +57,9 @@ Read this before every US run, together with ../lessons.md (the ASX lessons appl
 - Market filter (rule 11) shut for a ninth session: S&P 500 closed 7257.1 below its 50-day EMA 7467.2 (… 7297 → 7223 → 7257; small bounce, gap to EMA narrowed from 253 to 210 points). `candidates` run once; none reviewed, no orders placed. 8 gate-shut names (GILD, MSI, CB, EW, MA, LMT, DHR, YUM) went to the shadow journal.
 - Shadows: AEE filled at 10:30; DRI, ICE, CNP, EW, NDAQ cancelled on the open filter after a gap-up. 22 market-filter shadows live (12 positions, 10 orders), none closed, so no conclusion.
 - SPY line US$50,534; account US$534 behind by holding cash. Not evidence either way; the filter is a fixed rule.
+
+## 2026-12-09
+- No closed trades; nothing to tag. No positions, no pending orders.
+- Market filter (rule 11) shut for a tenth session: S&P 500 closed 7258.1 below its 50-day EMA 7459.0 (… 7297 → 7223 → 7257 → 7258; flat, gap to EMA narrowed slightly from 210 to 201 points). `candidates` run once: 503 scanned, 500 passed the stock gates, 87 shortlisted; none reviewed, no orders placed. 8 gate-shut names (ICE, SPG, CNP, MTD, AMGN, PG, YUM, MCK) went to the shadow journal.
+- Shadows: first closes. GEHC and AEE stopped, BRK.B stopped at breakeven (market-filter shadows now 3 closed, 0% win, avg -0.66R, 20 live). GILD and EW filled after 10:30; LMT no fill (before 10:30 only); MTD, MCK, MSI, CB, MA, DHR, YUM cancelled on the open filter after a gap-up. Three closes is far too few to read; early sign the filter is protecting rather than costing.
+- SPY line US$50,562; account US$562 behind by holding cash. Not evidence either way; the filter is a fixed rule.
