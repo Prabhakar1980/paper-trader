@@ -137,3 +137,12 @@ Read this before every run. Newest at the bottom. Process errors carry a fix; ba
 - Seventh day of stretched leaders whose replay edge is all trend drift. Debate shadows 1 closed (-1.02R), 2 live; no loosening before 10 closed.
 - Shadows: TPG and JHX filled at 11:00; ORG shadow hit target (market-filter shadows now 8 closed, 38% win, avg +0.33R); WOW stopped; SOL and SUN time-stopped; 9 shadow orders cancelled on the open filter after a gap-up.
 - IOZ line $50,000; account level with the benchmark (IOZ slipped back to its start price). Still not evidence of skill.
+
+## 2026-12-10
+- No ASX run was committed on 2026-12-09; today's `update` processed 9 and 10 Dec together. No real orders were live, so nothing was missed except one day of candidates.
+- No closed trades; nothing to tag. No pending orders were live.
+- Market filter (rule 11) still open. `candidates` run once: 1979 scanned, 265 passed gates, 53 shortlisted, 2 passed (IAG, SUN); 13 failed rule 16 resistance (SPK 1.4R closest), TPG failed replay expectancy (0.10R).
+- IAG skipped on debate (-0.47, no edge): stop-first 54%, drift-neutral +0.004R, 0.7 ATR above zone, ACCC/RAC WA headline risk. SUN skipped on debate (-0.29, no edge): stop-first 55%, drift-neutral +0.019R, FY27 premium outlook cut. Both Insurance, so they'd have clashed (rule 6) anyway. Calendars clear (HY results ~Feb); news.py feeds were down (ASX 404, news 503), web search found no halts or raisings.
+- Eighth day of stretched leaders whose replay edge is all trend drift. Resistance shadows now 8 closed, 12% win, avg -0.92R: rule 16 is protecting the account.
+- Shadows: ANZ filled at 12:26; JHX stopped at the open on 10 Dec; REH, MPL, CCP, BSL, AMC, ANN, IAG, MVW cancelled on the open filter after a gap-up.
+- IOZ line $49,782; account +$218 ahead by holding cash. Not evidence of skill.
