@@ -63,3 +63,9 @@ Read this before every US run, together with ../lessons.md (the ASX lessons appl
 - Market filter (rule 11) shut for a tenth session: S&P 500 closed 7258.1 below its 50-day EMA 7459.0 (… 7297 → 7223 → 7257 → 7258; flat, gap to EMA narrowed slightly from 210 to 201 points). `candidates` run once: 503 scanned, 500 passed the stock gates, 87 shortlisted; none reviewed, no orders placed. 8 gate-shut names (ICE, SPG, CNP, MTD, AMGN, PG, YUM, MCK) went to the shadow journal.
 - Shadows: first closes. GEHC and AEE stopped, BRK.B stopped at breakeven (market-filter shadows now 3 closed, 0% win, avg -0.66R, 20 live). GILD and EW filled after 10:30; LMT no fill (before 10:30 only); MTD, MCK, MSI, CB, MA, DHR, YUM cancelled on the open filter after a gap-up. Three closes is far too few to read; early sign the filter is protecting rather than costing.
 - SPY line US$50,562; account US$562 behind by holding cash. Not evidence either way; the filter is a fixed rule.
+
+## 2026-12-11 (covers the 10 and 11 Dec sessions; no run was made after 10 Dec)
+- No closed trades; nothing to tag. No positions, no pending orders.
+- Market filter (rule 11) shut for a twelfth session: S&P 500 fell to 7066.2, below its 50-day EMA 7428.1 (… 7257 → 7258 → 7066; gap to EMA widened from 201 to 362 points, the widest so far). `candidates` run once: 503 scanned, 500 passed the stock gates, 48 shortlisted; none reviewed, no orders placed. 8 gate-shut names (COR, AMT, VMRK, GD, NDAQ, MSI, MA, V) went to the shadow journal.
+- Shadows: WRB stopped, COST gap-stopped, AIZ breakeven stop, CNP filled and stopped the same day; SPG, MTD, PG, YUM, MCK, LMT filled; ICE cancelled on the open filter. Market-filter shadows now 7 closed, 0 wins, avg -0.56R, 23 live. Still under the 10-close threshold, but the blocked trades are losing, which supports the filter.
+- SPY line US$49,204; account US$796 ahead by holding cash as the index fell. Not evidence either way; the filter is a fixed rule.
