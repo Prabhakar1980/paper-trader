@@ -146,3 +146,11 @@ Read this before every run. Newest at the bottom. Process errors carry a fix; ba
 - Eighth day of stretched leaders whose replay edge is all trend drift. Resistance shadows now 8 closed, 12% win, avg -0.92R: rule 16 is protecting the account.
 - Shadows: ANZ filled at 12:26; JHX stopped at the open on 10 Dec; REH, MPL, CCP, BSL, AMC, ANN, IAG, MVW cancelled on the open filter after a gap-up.
 - IOZ line $49,782; account +$218 ahead by holding cash. Not evidence of skill.
+
+## 2026-12-14
+- No ASX run was committed on 2026-12-11; today's `update` processed 11 and 14 Dec together. No real orders were live, so nothing was missed except one day of candidates.
+- No closed trades; nothing to tag. No pending orders were live.
+- Market filter (rule 11) SHUT: ASX 200 closed 8865.7 below its 50-day EMA 8916.8, first shut day since late November. No candidates reviewed or placed; `candidates` shadowed 8 names (BXB, CPU, TLC, TCL, QAN, NHF, BWP, ARG) on the gate. 1978 scanned, 266 passed gates, 39 shortlisted.
+- Shadow journal, categories with 10+ closed: resistance 11 closed, 9% win, avg -0.96R (rule 16 keeps protecting the account); market-filter 11 closed, 27% win, avg +0.16R. No real trades to compare yet, so the market-filter result is a note for the 30-trade review only, not a reason to change anything.
+- Shadows: IAG filled at 11:00; CBA breakeven-stopped; GPT, CIP, MPL and ANZ stopped; IVV gap-stopped; RMD stop moved to breakeven; several cancelled on the open filter.
+- IOZ line $48,528 (market fell); account +$1,472 ahead by holding cash. Not evidence of skill.
