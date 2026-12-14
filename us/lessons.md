@@ -69,3 +69,9 @@ Read this before every US run, together with ../lessons.md (the ASX lessons appl
 - Market filter (rule 11) shut for a twelfth session: S&P 500 fell to 7066.2, below its 50-day EMA 7428.1 (… 7257 → 7258 → 7066; gap to EMA widened from 201 to 362 points, the widest so far). `candidates` run once: 503 scanned, 500 passed the stock gates, 48 shortlisted; none reviewed, no orders placed. 8 gate-shut names (COR, AMT, VMRK, GD, NDAQ, MSI, MA, V) went to the shadow journal.
 - Shadows: WRB stopped, COST gap-stopped, AIZ breakeven stop, CNP filled and stopped the same day; SPG, MTD, PG, YUM, MCK, LMT filled; ICE cancelled on the open filter. Market-filter shadows now 7 closed, 0 wins, avg -0.56R, 23 live. Still under the 10-close threshold, but the blocked trades are losing, which supports the filter.
 - SPY line US$49,204; account US$796 ahead by holding cash as the index fell. Not evidence either way; the filter is a fixed rule.
+
+## 2026-12-14
+- No closed trades; nothing to tag. No positions, no pending orders.
+- Market filter (rule 11) shut for a thirteenth session: S&P 500 fell to 6984.6, below its 50-day EMA 7410.7 (… 7258 → 7066 → 6985; gap to EMA widened from 362 to 426 points, the widest so far). `candidates` run once: 503 scanned, 500 passed the stock gates, 39 shortlisted; none reviewed, no orders placed. 8 gate-shut names (LYV, AMT, AMGN, AWK, COR, ICE, WELL, VMRK) went to the shadow journal.
+- Shadows: GILD gap-stopped; MA filled at 10:46; AMGN expired unfilled; COR, AMT, VMRK, GD, NDAQ, MSI cancelled on the open filter after a gap-up. Market-filter shadows now 8 closed, 0 wins, avg -0.63R, 23 live. Two more closes reach the 10-close threshold; so far the blocked trades keep losing, which supports the filter.
+- SPY line US$48,656; account US$1,344 ahead by holding cash as the index fell. Not evidence either way; the filter is a fixed rule.
