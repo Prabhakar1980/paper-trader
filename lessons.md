@@ -154,3 +154,10 @@ Read this before every run. Newest at the bottom. Process errors carry a fix; ba
 - Shadow journal, categories with 10+ closed: resistance 11 closed, 9% win, avg -0.96R (rule 16 keeps protecting the account); market-filter 11 closed, 27% win, avg +0.16R. No real trades to compare yet, so the market-filter result is a note for the 30-trade review only, not a reason to change anything.
 - Shadows: IAG filled at 11:00; CBA breakeven-stopped; GPT, CIP, MPL and ANZ stopped; IVV gap-stopped; RMD stop moved to breakeven; several cancelled on the open filter.
 - IOZ line $48,528 (market fell); account +$1,472 ahead by holding cash. Not evidence of skill.
+
+## 2026-12-15
+- No closed trades; nothing to tag. No pending orders were live.
+- Market filter (rule 11) SHUT for a second day: ASX 200 closed 8838.3 below its 50-day EMA 8913.7. No candidates reviewed or placed; `candidates` shadowed 8 names (TCL, SOL, DOW, AGL, BWP, CIP, ARG, IEU) on the gate. 1978 scanned, 265 passed gates, 43 shortlisted.
+- Shadow journal, categories with 10+ closed: resistance 11 closed, 9% win, avg -0.96R (rule 16 still protecting the account); market-filter 12 closed, 25% win, avg +0.02R (edge fading toward zero). No real trades yet; note for the 30-trade review only.
+- Shadows: QAN filled at 11:00; APA gap-stopped; TCL, BWP, ARG cancelled on the open filter; CPU and TLC no fill (before 11:00 only).
+- IOZ line $48,392 (market fell again); account +$1,608 ahead by holding cash. Not evidence of skill.
