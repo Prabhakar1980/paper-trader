@@ -87,3 +87,9 @@ Read this before every US run, together with ../lessons.md (the ASX lessons appl
 - Market filter (rule 11) shut for a fifteenth session: S&P 500 closed 6974.1, below its 50-day EMA 7374.1 (… 7066 → 6985 → 6894 → 6974; bounce, gap to EMA narrowed from 497 to 400 points). `candidates` run once: 503 scanned, 500 passed the stock gates, 22 shortlisted; none reviewed, no orders placed. 8 gate-shut names (PG, MSI, LYV, DIS, AMGN, AMT, UDR, LH) went to the shadow journal.
 - Shadows: KO, ADP, PG, MCK, MA gap-stopped and MMM, V stopped at the open; AWK, VMRK, VZ (10:30) and MCD (10:31) filled; AMT, LYV cancelled on the open filter after a gap-up; WELL, DPZ no fill (limit traded only before 10:30). Market-filter shadows now 19 closed, 0 wins, avg -0.90R, 20 live. Every blocked trade so far has lost; the filter keeps protecting the account. Rule 11 is fixed; note for the 30-trade review.
 - SPY line US$48,566; account US$1,434 ahead by holding cash. Not evidence of skill.
+
+## 2026-12-17
+- No closed trades; nothing to tag. No positions, no pending orders.
+- Market filter (rule 11) shut for a sixteenth session: S&P 500 closed 7196.6, below its 50-day EMA 7367.1 (… 6985 → 6894 → 6974 → 7197; second bounce, gap to EMA narrowed from 400 to 171 points, the narrowest since early December). `candidates` run once; none reviewed, no orders placed. 8 gate-shut names (NDAQ, MSI, AMGN, WELL, LH, DIS, DGX, PTC) went to the shadow journal.
+- Shadows: PG (10:30) and DPZ (10:31) filled; WELL, MSI, LYV, DIS, AMGN, LH cancelled on the open filter after a gap-up. No shadow closes today: market-filter shadows still 19 closed, 0 wins, avg -0.90R, 22 live. The index is closing in on its EMA; the filter may reopen soon, and the gap-up cancellations show the open filter will matter then.
+- SPY line US$50,170; account US$170 behind by holding cash as the index rebounded. Not evidence either way; the filter is a fixed rule.
