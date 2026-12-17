@@ -167,3 +167,10 @@ Read this before every run. Newest at the bottom. Process errors carry a fix; ba
 - Market filter (rule 11) SHUT for a third day: ASX 200 closed 8721.8 below its 50-day EMA 8909.1 (gap widening). No candidates reviewed or placed; `candidates` shadowed 6 names (CAR, SPK, SHL, AGL, ALL, AFI) on the gate. 1983 scanned, 266 passed gates, 37 shortlisted.
 - Shadow journal, categories with 10+ closed: resistance 12 closed, 8% win, avg -0.97R (rule 16 still protecting the account); market-filter 13 closed, 31% win, avg +0.12R. No real trades to compare; note for the 30-trade review only.
 - Shadows: TLC, NHF, TCL, SOL, CIP, ARG, IEU filled after 11:00 into a falling market; ALL time-stopped; BOQ stopped at 10:01; DOW and AGL cancelled on the open filter.
+
+## 2026-12-17
+- No closed trades; nothing to tag. No pending orders were live.
+- Market filter (rule 11) SHUT for a fourth day: ASX 200 closed 8724.4 below its 50-day EMA 8899.1. No candidates reviewed or placed; `candidates` shadowed 8 names (SHL, RHC, CPU, DXI, BXB, ASX, DOW, ALL) on the gate. 1983 scanned, 269 passed gates, 44 shortlisted.
+- Shadow journal, categories with 10+ closed: resistance 12 closed, 8% win, avg -0.97R (rule 16 still protecting the account); market-filter 14 closed, 36% win, avg +0.19R (ASX shadow time-stopped today). No real trades to compare; note for the 30-trade review only.
+- Shadows: BXB and CPU expired unfilled; BWP, SPK, SHL, AGL, ALL, AFI cancelled on the open filter after a gap-up; CAR no fill (before 11:00 only).
+- IOZ line $47,792; account +$2,208 ahead by holding cash. Not evidence of skill.
