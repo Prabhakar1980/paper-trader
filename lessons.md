@@ -189,3 +189,11 @@ Read this before every run. Newest at the bottom. Process errors carry a fix; ba
 - Shadows: DXI filled at 11:17; ALL filled at 11:00; AGL filled at 11:00 and stopped at 14:21 the same day; IEU stop moved to breakeven; BXB, CPU, QBE, CAR, SHL cancelled on the open filter; ASX no fill (before 11:00 only).
 - IOZ line $48,555 (market rose again); account +$1,445 ahead by holding cash. Not evidence of skill.
 - A near miss is still a shut gate. If the filter reopens tomorrow, check for the thin Christmas week (early close 24 Dec, holidays after) and January distribution ex-dates (rule 14) before placing.
+
+## 2026-12-22
+- No closed trades; nothing to tag. No pending orders were live.
+- Market filter (rule 11) SHUT for a seventh day, by only 3 points: ASX 200 closed 8890.6 vs its 50-day EMA 8893.8 (gap 175 → 106 → 19 → 3). No candidates reviewed or placed; `candidates` run once and shadowed 8 names (WDS, QBE, MPL, MGR, MVW, GL1, AGL, COH) on the gate. 1981 scanned, 273 passed gates, 54 shortlisted. The report's "Gates: OPEN" covers loss/risk budgets only.
+- Shadow journal, categories with 10+ closed (no new closes today): resistance 12 closed, 8% win, avg -0.97R; market-filter 15 closed, 33% win, avg +0.10R. No real trades to compare; note for the 30-trade review only.
+- Shadows: ASX, DOW, QBE, MGR, CAR, GOZ, MVW, RHC, CPU all cancelled on the open filter after a gap-up.
+- IOZ line $48,624; account +$1,376 ahead by holding cash. Not evidence of skill.
+- If the filter reopens tomorrow (23 Dec), any order placed would sit through the 24 Dec early close and the holiday break; with a 3-day expiry and thin volume, check rule 14 January ex-dates (ETFs especially) and be wary of placing into the break.
