@@ -197,3 +197,11 @@ Read this before every run. Newest at the bottom. Process errors carry a fix; ba
 - Shadows: ASX, DOW, QBE, MGR, CAR, GOZ, MVW, RHC, CPU all cancelled on the open filter after a gap-up.
 - IOZ line $48,624; account +$1,376 ahead by holding cash. Not evidence of skill.
 - If the filter reopens tomorrow (23 Dec), any order placed would sit through the 24 Dec early close and the holiday break; with a 3-day expiry and thin volume, check rule 14 January ex-dates (ETFs especially) and be wary of placing into the break.
+
+## 2026-12-23
+- No closed trades; nothing to tag. No pending orders were live.
+- Market filter (rule 11) REOPENED after seven shut days: ASX 200 closed 8968.5 above its 50-day EMA 8896.9. `candidates` run once: 1981 scanned, 274 passed gates, 54 shortlisted, 0 passed. 14 failed rule 16 resistance (NHF 1.7R closest), SOL and COH failed the $2,200 minimum position. Nothing reached the news/calendar/debate review, so no skips to log; 8 shadowed (WDS, QBE, MGR, COH, AGL, WOR, SGH, WPR).
+- The gate reopened on a gap-up day: leaders are pressed against resistance, so rule 16 kept the book flat. With the 24 Dec early close and holiday break ahead, being flat is no loss.
+- Shadow journal, categories with 10+ closed: resistance 14 closed, 21% win, avg -0.61R (BSL hit target, AUB time-stopped; still protecting the account); market-filter 15 closed, 33% win, avg +0.10R. No real trades to compare; note for the 30-trade review only.
+- Shadows: BXB, WDS, QBE, MGR, MVW, AGL, COH cancelled on the open filter; MPL no fill (before 11:00 only); DXS, SOL, CIP stops moved to breakeven.
+- IOZ line $49,046 (market rose); account +$954 ahead by holding cash. Not evidence of skill.
