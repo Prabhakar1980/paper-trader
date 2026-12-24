@@ -205,3 +205,11 @@ Read this before every run. Newest at the bottom. Process errors carry a fix; ba
 - Shadow journal, categories with 10+ closed: resistance 14 closed, 21% win, avg -0.61R (BSL hit target, AUB time-stopped; still protecting the account); market-filter 15 closed, 33% win, avg +0.10R. No real trades to compare; note for the 30-trade review only.
 - Shadows: BXB, WDS, QBE, MGR, MVW, AGL, COH cancelled on the open filter; MPL no fill (before 11:00 only); DXS, SOL, CIP stops moved to breakeven.
 - IOZ line $49,046 (market rose); account +$954 ahead by holding cash. Not evidence of skill.
+
+## 2026-12-24
+- No closed trades; nothing to tag. No pending orders were live.
+- Market filter (rule 11) open for a second day. `candidates` run once: 1981 scanned, 273 passed gates, 59 shortlisted, 0 passed. 14 failed rule 16 resistance (NHF 1.7R closest again), BSL and SOL failed the $2,200 minimum position. Nothing reached the news/calendar/debate review, so no skips to log; 8 shadowed (WPR, QBE, MPL, BSL, MGR, TLS, VCX, MVA).
+- Early-close Christmas Eve session; flat into the holiday break is fine. Next session is 29 Dec (25, 26 Dec and the 28 Dec Boxing Day substitute are holidays); thin trade until January.
+- Shadow journal (no new closes): resistance 14 closed, 21% win, avg -0.61R; market-filter 15 closed, 33% win, avg +0.10R. No real trades to compare; note for the 30-trade review only.
+- Shadows: MPL, WDS, QBE, MGR, COH, AGL, WOR, SGH, WPR all cancelled on the open filter after a gap-up.
+- IOZ line $49,400 (market rose); account +$600 ahead by holding cash. Not evidence of skill.

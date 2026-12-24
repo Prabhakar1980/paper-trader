@@ -249,6 +249,14 @@
    "positions": 0,
    "orders": 0,
    "benchmark": 49046.07
+  },
+  {
+   "date": "2026-12-24",
+   "equity": 50000.0,
+   "cash": 50000.0,
+   "positions": 0,
+   "orders": 0,
+   "benchmark": 49400.38
   }
  ],
  "positions": [],
@@ -319,7 +327,7 @@
    "cancel_date": "2026-11-13"
   }
  ],
- "last_processed": "2026-12-23",
+ "last_processed": "2026-12-24",
  "halted": false,
  "halt_reason": null,
  "breaches": [],
@@ -327,25 +335,6 @@
  "created": "2026-11-11",
  "shadow": {
   "orders": [
-   {
-    "id": "S0240",
-    "code": "MPL",
-    "qty": 556,
-    "limit": 5.3,
-    "stop": 5.15,
-    "target": 5.6,
-    "atr": 0.0979,
-    "sector": "",
-    "placed": "2026-12-22",
-    "days_live": 1,
-    "thesis": "gate: market filter: ASX 200 8890.6 below its 50-day EMA 8893.8",
-    "review": {
-     "category": "gate: market filter",
-     "why": "gate: market filter: ASX 200 8890.6 below its 50-day EMA 8893.8",
-     "expected_R": 0.081,
-     "score": 90
-    }
-   },
    {
     "id": "S0243",
     "code": "GL1",
@@ -356,7 +345,7 @@
     "atr": 0.0275,
     "sector": "",
     "placed": "2026-12-22",
-    "days_live": 1,
+    "days_live": 2,
     "thesis": "gate: market filter: ASX 200 8890.6 below its 50-day EMA 8893.8",
     "review": {
      "category": "gate: market filter",
@@ -366,155 +355,155 @@
     }
    },
    {
-    "id": "S0246",
-    "code": "WDS",
-    "qty": 78,
-    "limit": 32.58,
-    "stop": 31.45,
-    "target": 34.84,
-    "atr": 0.7517,
+    "id": "S0254",
+    "code": "WPR",
+    "qty": 1112,
+    "limit": 2.32,
+    "stop": 2.25,
+    "target": 2.46,
+    "atr": 0.0402,
     "sector": "",
-    "placed": "2026-12-23",
+    "placed": "2026-12-24",
     "days_live": 0,
-    "thesis": "resistance 33.350 leaves 0.7R (< 2.0R)",
+    "thesis": "resistance 2.410 leaves 1.3R (< 2.0R)",
     "review": {
      "category": "resistance",
-     "why": "resistance 33.350 leaves 0.7R (< 2.0R)",
-     "expected_R": 0.289,
+     "why": "resistance 2.410 leaves 1.3R (< 2.0R)",
+     "expected_R": -0.114,
      "score": 95
     }
    },
    {
-    "id": "S0247",
+    "id": "S0255",
     "code": "QBE",
-    "qty": 70,
-    "limit": 28.32,
+    "qty": 56,
+    "limit": 28.63,
     "stop": 27.06,
-    "target": 30.84,
-    "atr": 0.5246,
+    "target": 31.77,
+    "atr": 0.5043,
     "sector": "",
-    "placed": "2026-12-23",
+    "placed": "2026-12-24",
     "days_live": 0,
-    "thesis": "resistance 29.380 leaves 0.8R (< 2.0R)",
+    "thesis": "resistance 29.380 leaves 0.5R (< 2.0R)",
     "review": {
      "category": "resistance",
-     "why": "resistance 29.380 leaves 0.8R (< 2.0R)",
-     "expected_R": 0.388,
+     "why": "resistance 29.380 leaves 0.5R (< 2.0R)",
+     "expected_R": 0.363,
      "score": 90
     }
    },
    {
-    "id": "S0248",
+    "id": "S0256",
+    "code": "MPL",
+    "qty": 494,
+    "limit": 5.35,
+    "stop": 5.18,
+    "target": 5.69,
+    "atr": 0.0963,
+    "sector": "",
+    "placed": "2026-12-24",
+    "days_live": 0,
+    "thesis": "resistance 5.470 leaves 0.7R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 5.470 leaves 0.7R (< 2.0R)",
+     "expected_R": 0.098,
+     "score": 90
+    }
+   },
+   {
+    "id": "S0257",
+    "code": "BSL",
+    "qty": 31,
+    "limit": 35.14,
+    "stop": 32.31,
+    "target": 40.8,
+    "atr": 0.755,
+    "sector": "",
+    "placed": "2026-12-24",
+    "days_live": 0,
+    "thesis": "position $1089 below $2200 (brokerage drag)",
+    "review": {
+     "category": "size/brokerage",
+     "why": "position $1089 below $2200 (brokerage drag)",
+     "expected_R": 0.235,
+     "score": 90
+    }
+   },
+   {
+    "id": "S0258",
     "code": "MGR",
     "qty": 1369,
     "limit": 1.93,
     "stop": 1.87,
     "target": 2.05,
-    "atr": 0.0388,
+    "atr": 0.0379,
     "sector": "",
-    "placed": "2026-12-23",
+    "placed": "2026-12-24",
     "days_live": 0,
     "thesis": "resistance 2.020 leaves 1.5R (< 2.0R)",
     "review": {
      "category": "resistance",
      "why": "resistance 2.020 leaves 1.5R (< 2.0R)",
-     "expected_R": -0.074,
+     "expected_R": -0.064,
      "score": 90
     }
    },
    {
-    "id": "S0249",
-    "code": "COH",
-    "qty": 12,
-    "limit": 157.47,
-    "stop": 150.16,
-    "target": 172.09,
-    "atr": 3.8743,
+    "id": "S0259",
+    "code": "TLS",
+    "qty": 684,
+    "limit": 5.24,
+    "stop": 5.12,
+    "target": 5.48,
+    "atr": 0.0766,
     "sector": "",
-    "placed": "2026-12-23",
+    "placed": "2026-12-24",
     "days_live": 0,
-    "thesis": "position $1890 below $2200 (brokerage drag)",
+    "thesis": "resistance 5.370 leaves 1.1R (< 2.0R)",
     "review": {
-     "category": "size/brokerage",
-     "why": "position $1890 below $2200 (brokerage drag)",
-     "expected_R": -0.125,
-     "score": 85
+     "category": "resistance",
+     "why": "resistance 5.370 leaves 1.1R (< 2.0R)",
+     "expected_R": 0.124,
+     "score": 90
     }
    },
    {
-    "id": "S0250",
-    "code": "AGL",
-    "qty": 404,
-    "limit": 9.18,
-    "stop": 8.97,
-    "target": 9.6,
-    "atr": 0.1356,
+    "id": "S0260",
+    "code": "VCX",
+    "qty": 890,
+    "limit": 2.46,
+    "stop": 2.37,
+    "target": 2.64,
+    "atr": 0.0566,
     "sector": "",
-    "placed": "2026-12-23",
+    "placed": "2026-12-24",
     "days_live": 0,
-    "thesis": "resistance 9.350 leaves 0.8R (< 2.0R)",
+    "thesis": "resistance 2.555 leaves 1.1R (< 2.0R)",
     "review": {
      "category": "resistance",
-     "why": "resistance 9.350 leaves 0.8R (< 2.0R)",
-     "expected_R": -0.077,
-     "score": 85
+     "why": "resistance 2.555 leaves 1.1R (< 2.0R)",
+     "expected_R": -0.019,
+     "score": 90
     }
    },
    {
-    "id": "S0251",
-    "code": "WOR",
-    "qty": 254,
-    "limit": 10.7,
-    "stop": 10.36,
-    "target": 11.38,
-    "atr": 0.2263,
+    "id": "S0261",
+    "code": "MVA",
+    "qty": 181,
+    "limit": 24.01,
+    "stop": 23.53,
+    "target": 24.97,
+    "atr": 0.3185,
     "sector": "",
-    "placed": "2026-12-23",
+    "placed": "2026-12-24",
     "days_live": 0,
-    "thesis": "resistance 10.970 leaves 0.8R (< 2.0R)",
+    "thesis": "resistance 24.260 leaves 0.5R (< 2.0R)",
     "review": {
      "category": "resistance",
-     "why": "resistance 10.970 leaves 0.8R (< 2.0R)",
-     "expected_R": -0.025,
-     "score": 85
-    }
-   },
-   {
-    "id": "S0252",
-    "code": "SGH",
-    "qty": 70,
-    "limit": 41.21,
-    "stop": 39.96,
-    "target": 43.71,
-    "atr": 0.8316,
-    "sector": "",
-    "placed": "2026-12-23",
-    "days_live": 0,
-    "thesis": "resistance 42.140 leaves 0.7R (< 2.0R)",
-    "review": {
-     "category": "resistance",
-     "why": "resistance 42.140 leaves 0.7R (< 2.0R)",
-     "expected_R": -0.07,
-     "score": 85
-    }
-   },
-   {
-    "id": "S0253",
-    "code": "WPR",
-    "qty": 1112,
-    "limit": 2.31,
-    "stop": 2.24,
-    "target": 2.45,
-    "atr": 0.0403,
-    "sector": "",
-    "placed": "2026-12-23",
-    "days_live": 0,
-    "thesis": "resistance 2.410 leaves 1.4R (< 2.0R)",
-    "review": {
-     "category": "resistance",
-     "why": "resistance 2.410 leaves 1.4R (< 2.0R)",
-     "expected_R": -0.124,
-     "score": 85
+     "why": "resistance 24.260 leaves 0.5R (< 2.0R)",
+     "expected_R": 0.108,
+     "score": 90
     }
    }
   ],
@@ -540,11 +529,11 @@
     "entry_resolution": "1m",
     "init_stop": 6.02,
     "init_risk_per_share": 0.2,
-    "bars_held": 13,
-    "mfe": 6.554999828338623,
+    "bars_held": 14,
+    "mfe": 6.599999904632568,
     "mae": 6.170000076293945,
     "be_moved": true,
-    "last_close": 6.5
+    "last_close": 6.579999923706055
    },
    {
     "id": "S0150",
@@ -567,11 +556,11 @@
     "entry_resolution": "1m",
     "init_stop": 7.26,
     "init_risk_per_share": 0.205,
-    "bars_held": 12,
+    "bars_held": 13,
     "mfe": 7.690000057220459,
     "mae": 7.409999847412109,
     "be_moved": false,
-    "last_close": 7.599999904632568
+    "last_close": 7.610000133514404
    },
    {
     "id": "S0161",
@@ -594,11 +583,11 @@
     "entry_resolution": "1m",
     "init_stop": 4.01,
     "init_risk_per_share": 0.18,
-    "bars_held": 11,
+    "bars_held": 12,
     "mfe": 4.400000095367432,
     "mae": 4.159999847412109,
     "be_moved": false,
-    "last_close": 4.380000114440918
+    "last_close": 4.360000133514404
    },
    {
     "id": "S0184",
@@ -621,11 +610,11 @@
     "entry_resolution": "1m",
     "init_stop": 15.04,
     "init_risk_per_share": 0.37,
-    "bars_held": 8,
+    "bars_held": 9,
     "mfe": 15.899999618530273,
     "mae": 15.34000015258789,
     "be_moved": false,
-    "last_close": 15.75
+    "last_close": 15.859999656677246
    },
    {
     "id": "S0185",
@@ -648,11 +637,11 @@
     "entry_resolution": "1m",
     "init_stop": 34.67,
     "init_risk_per_share": 0.75,
-    "bars_held": 8,
+    "bars_held": 9,
     "mfe": 37.380001068115234,
     "mae": 35.369998931884766,
     "be_moved": true,
-    "last_close": 37.040000915527344
+    "last_close": 37.150001525878906
    },
    {
     "id": "S0190",
@@ -675,11 +664,11 @@
     "entry_resolution": "1m",
     "init_stop": 8.96,
     "init_risk_per_share": 0.21,
-    "bars_held": 7,
-    "mfe": 9.4399995803833,
+    "bars_held": 8,
+    "mfe": 9.479999542236328,
     "mae": 9.010000228881836,
     "be_moved": false,
-    "last_close": 9.4399995803833
+    "last_close": 9.479999542236328
    },
    {
     "id": "S0196",
@@ -702,11 +691,11 @@
     "entry_resolution": "1m",
     "init_stop": 9.4,
     "init_risk_per_share": 0.41,
-    "bars_held": 6,
+    "bars_held": 7,
     "mfe": 9.960000038146973,
     "mae": 9.65999984741211,
     "be_moved": false,
-    "last_close": 9.859999656677246
+    "last_close": 9.880000114440918
    },
    {
     "id": "S0194",
@@ -729,11 +718,11 @@
     "entry_resolution": "1m",
     "init_stop": 5.4,
     "init_risk_per_share": 0.15,
-    "bars_held": 5,
+    "bars_held": 6,
     "mfe": 5.635000228881836,
     "mae": 5.5,
     "be_moved": false,
-    "last_close": 5.610000133514404
+    "last_close": 5.579999923706055
    },
    {
     "id": "S0197",
@@ -756,11 +745,11 @@
     "entry_resolution": "1m",
     "init_stop": 6.85,
     "init_risk_per_share": 0.24,
-    "bars_held": 5,
+    "bars_held": 6,
     "mfe": 7.210000038146973,
     "mae": 7.010000228881836,
     "be_moved": false,
-    "last_close": 7.170000076293945
+    "last_close": 7.210000038146973
    },
    {
     "id": "S0200",
@@ -783,11 +772,11 @@
     "entry_resolution": "1m",
     "init_stop": 14.61,
     "init_risk_per_share": 0.4,
-    "bars_held": 5,
+    "bars_held": 6,
     "mfe": 15.270000457763672,
     "mae": 14.800000190734863,
     "be_moved": false,
-    "last_close": 15.140000343322754
+    "last_close": 15.210000038146973
    },
    {
     "id": "S0201",
@@ -810,11 +799,11 @@
     "entry_resolution": "1m",
     "init_stop": 45.83,
     "init_risk_per_share": 1.55,
-    "bars_held": 5,
-    "mfe": 49.72999954223633,
+    "bars_held": 6,
+    "mfe": 49.90999984741211,
     "mae": 47.25,
     "be_moved": true,
-    "last_close": 49.63999938964844
+    "last_close": 49.540000915527344
    },
    {
     "id": "S0205",
@@ -837,11 +826,11 @@
     "entry_resolution": "1m",
     "init_stop": 2.87,
     "init_risk_per_share": 0.055,
-    "bars_held": 5,
-    "mfe": 3.0199999809265137,
+    "bars_held": 6,
+    "mfe": 3.0299999713897705,
     "mae": 2.9100000858306885,
     "be_moved": true,
-    "last_close": 3.009999990463257
+    "last_close": 3.0299999713897705
    },
    {
     "id": "S0206",
@@ -864,11 +853,11 @@
     "entry_resolution": "1m",
     "init_stop": 9.39,
     "init_risk_per_share": 0.12,
-    "bars_held": 5,
+    "bars_held": 6,
     "mfe": 9.5600004196167,
     "mae": 9.430000305175781,
     "be_moved": false,
-    "last_close": 9.529999732971191
+    "last_close": 9.550000190734863
    },
    {
     "id": "S0207",
@@ -891,11 +880,11 @@
     "entry_resolution": "1m",
     "init_stop": 97.97,
     "init_risk_per_share": 0.53,
-    "bars_held": 5,
-    "mfe": 100.63999938964844,
+    "bars_held": 6,
+    "mfe": 101.45999908447266,
     "mae": 98.2699966430664,
     "be_moved": true,
-    "last_close": 100.55999755859375
+    "last_close": 101.05000305175781
    },
    {
     "id": "S0217",
@@ -918,11 +907,11 @@
     "entry_resolution": "1m",
     "init_stop": 2.5,
     "init_risk_per_share": 0.07,
-    "bars_held": 2,
-    "mfe": 2.5999999046325684,
+    "bars_held": 3,
+    "mfe": 2.615000009536743,
     "mae": 2.559999942779541,
     "be_moved": false,
-    "last_close": 2.5999999046325684
+    "last_close": 2.609999895095825
    },
    {
     "id": "S0229",
@@ -945,11 +934,11 @@
     "entry_resolution": "1m",
     "init_stop": 66.68,
     "init_risk_per_share": 2.25,
-    "bars_held": 2,
-    "mfe": 70.38500213623047,
+    "bars_held": 3,
+    "mfe": 70.44999694824219,
     "mae": 68.15499877929688,
     "be_moved": false,
-    "last_close": 70.29000091552734
+    "last_close": 70.1500015258789
    }
   ],
   "closed": [
@@ -6070,9 +6059,198 @@
     },
     "cancel_reason": "opened 163.050, more than 0.5 ATR above the limit",
     "cancel_date": "2026-12-23"
+   },
+   {
+    "id": "S0240",
+    "code": "MPL",
+    "qty": 556,
+    "limit": 5.3,
+    "stop": 5.15,
+    "target": 5.6,
+    "atr": 0.0979,
+    "sector": "",
+    "placed": "2026-12-22",
+    "days_live": 2,
+    "thesis": "gate: market filter: ASX 200 8890.6 below its 50-day EMA 8893.8",
+    "review": {
+     "category": "gate: market filter",
+     "why": "gate: market filter: ASX 200 8890.6 below its 50-day EMA 8893.8",
+     "expected_R": 0.081,
+     "score": 90
+    },
+    "cancel_reason": "opened 5.400, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-12-24"
+   },
+   {
+    "id": "S0246",
+    "code": "WDS",
+    "qty": 78,
+    "limit": 32.58,
+    "stop": 31.45,
+    "target": 34.84,
+    "atr": 0.7517,
+    "sector": "",
+    "placed": "2026-12-23",
+    "days_live": 1,
+    "thesis": "resistance 33.350 leaves 0.7R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 33.350 leaves 0.7R (< 2.0R)",
+     "expected_R": 0.289,
+     "score": 95
+    },
+    "cancel_reason": "opened 33.100, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-12-24"
+   },
+   {
+    "id": "S0247",
+    "code": "QBE",
+    "qty": 70,
+    "limit": 28.32,
+    "stop": 27.06,
+    "target": 30.84,
+    "atr": 0.5246,
+    "sector": "",
+    "placed": "2026-12-23",
+    "days_live": 1,
+    "thesis": "resistance 29.380 leaves 0.8R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 29.380 leaves 0.8R (< 2.0R)",
+     "expected_R": 0.388,
+     "score": 90
+    },
+    "cancel_reason": "opened 28.880, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-12-24"
+   },
+   {
+    "id": "S0248",
+    "code": "MGR",
+    "qty": 1369,
+    "limit": 1.93,
+    "stop": 1.87,
+    "target": 2.05,
+    "atr": 0.0388,
+    "sector": "",
+    "placed": "2026-12-23",
+    "days_live": 1,
+    "thesis": "resistance 2.020 leaves 1.5R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 2.020 leaves 1.5R (< 2.0R)",
+     "expected_R": -0.074,
+     "score": 90
+    },
+    "cancel_reason": "opened 2.000, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-12-24"
+   },
+   {
+    "id": "S0249",
+    "code": "COH",
+    "qty": 12,
+    "limit": 157.47,
+    "stop": 150.16,
+    "target": 172.09,
+    "atr": 3.8743,
+    "sector": "",
+    "placed": "2026-12-23",
+    "days_live": 1,
+    "thesis": "position $1890 below $2200 (brokerage drag)",
+    "review": {
+     "category": "size/brokerage",
+     "why": "position $1890 below $2200 (brokerage drag)",
+     "expected_R": -0.125,
+     "score": 85
+    },
+    "cancel_reason": "opened 164.390, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-12-24"
+   },
+   {
+    "id": "S0250",
+    "code": "AGL",
+    "qty": 404,
+    "limit": 9.18,
+    "stop": 8.97,
+    "target": 9.6,
+    "atr": 0.1356,
+    "sector": "",
+    "placed": "2026-12-23",
+    "days_live": 1,
+    "thesis": "resistance 9.350 leaves 0.8R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 9.350 leaves 0.8R (< 2.0R)",
+     "expected_R": -0.077,
+     "score": 85
+    },
+    "cancel_reason": "opened 9.340, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-12-24"
+   },
+   {
+    "id": "S0251",
+    "code": "WOR",
+    "qty": 254,
+    "limit": 10.7,
+    "stop": 10.36,
+    "target": 11.38,
+    "atr": 0.2263,
+    "sector": "",
+    "placed": "2026-12-23",
+    "days_live": 1,
+    "thesis": "resistance 10.970 leaves 0.8R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 10.970 leaves 0.8R (< 2.0R)",
+     "expected_R": -0.025,
+     "score": 85
+    },
+    "cancel_reason": "opened 10.980, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-12-24"
+   },
+   {
+    "id": "S0252",
+    "code": "SGH",
+    "qty": 70,
+    "limit": 41.21,
+    "stop": 39.96,
+    "target": 43.71,
+    "atr": 0.8316,
+    "sector": "",
+    "placed": "2026-12-23",
+    "days_live": 1,
+    "thesis": "resistance 42.140 leaves 0.7R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 42.140 leaves 0.7R (< 2.0R)",
+     "expected_R": -0.07,
+     "score": 85
+    },
+    "cancel_reason": "opened 42.400, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-12-24"
+   },
+   {
+    "id": "S0253",
+    "code": "WPR",
+    "qty": 1112,
+    "limit": 2.31,
+    "stop": 2.24,
+    "target": 2.45,
+    "atr": 0.0403,
+    "sector": "",
+    "placed": "2026-12-23",
+    "days_live": 1,
+    "thesis": "resistance 2.410 leaves 1.4R (< 2.0R)",
+    "review": {
+     "category": "resistance",
+     "why": "resistance 2.410 leaves 1.4R (< 2.0R)",
+     "expected_R": -0.124,
+     "score": 85
+    },
+    "cancel_reason": "opened 2.340, more than 0.5 ATR above the limit",
+    "cancel_date": "2026-12-24"
    }
   ],
-  "next_id": 254
+  "next_id": 262
  },
  "benchmark": {
   "code": "IOZ",
