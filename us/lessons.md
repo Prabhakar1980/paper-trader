@@ -126,3 +126,6 @@ Read this before every US run, together with ../lessons.md (the ASX lessons appl
 - Process note: `place --debate` takes the bare verdict word BULL (the debate_score "bull case wins" result), not a summary; put the summary in --thesis. The first attempt was refused for format only.
 - Shadows: MRSH time-stopped; VMRK and DPZ stops to breakeven; ECL expired; REGN, DIS, CAH, CME, UPS, VRSN, LYV, AMGN cancelled on the open filter after a gap-up. Market-filter shadows now 22 closed, 9% win, avg -0.67R, 10 live.
 - SPY line US$51,642; account US$1,642 behind by holding cash. Not evidence either way.
+
+## 2026-12-25 (market closed)
+- US market closed for Christmas Day; `update` processed nothing. No review, no candidates, no report. V resting limit 5 @ 440.74 (stop 422.60, target 477.02) carries to Mon 28 Dec.
