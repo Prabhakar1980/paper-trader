@@ -213,3 +213,6 @@ Read this before every run. Newest at the bottom. Process errors carry a fix; ba
 - Shadow journal (no new closes): resistance 14 closed, 21% win, avg -0.61R; market-filter 15 closed, 33% win, avg +0.10R. No real trades to compare; note for the 30-trade review only.
 - Shadows: MPL, WDS, QBE, MGR, COH, AGL, WOR, SGH, WPR all cancelled on the open filter after a gap-up.
 - IOZ line $49,400 (market rose); account +$600 ahead by holding cash. Not evidence of skill.
+
+## 2026-12-25
+- Market closed (Christmas Day). `update` processed no bars; no review, candidates or orders. Account flat at $50,000, no pending orders. Next session 29 Dec.
