@@ -216,3 +216,6 @@ Read this before every run. Newest at the bottom. Process errors carry a fix; ba
 
 ## 2026-12-25
 - Market closed (Christmas Day). `update` processed no bars; no review, candidates or orders. Account flat at $50,000, no pending orders. Next session 29 Dec.
+
+## 2026-12-28
+- Market closed (Boxing Day substitute holiday). `update` processed no bars; no review, candidates or orders. Account flat at $50,000, no pending orders. Next session 29 Dec.
