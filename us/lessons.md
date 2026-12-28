@@ -129,3 +129,10 @@ Read this before every US run, together with ../lessons.md (the ASX lessons appl
 
 ## 2026-12-25 (market closed)
 - US market closed for Christmas Day; `update` processed nothing. No review, no candidates, no report. V resting limit 5 @ 440.74 (stop 422.60, target 477.02) carries to Mon 28 Dec.
+
+## 2026-12-28
+- No closed trades; nothing to tag. No positions.
+- V resting limit 5 @ 440.74 cancelled on the open filter: opened 446.66, more than 0.5 ATR above the limit. Process correct; a gap-up away from a pullback limit is exactly what the filter is for.
+- Market filter (rule 11) open for a third session: S&P 500 closed 7419.0 above its 50-day EMA 7367.6 (gap +51, down from +65). `candidates` run once: 503 scanned, 500 passed the stock gates, 70 shortlisted, 0 candidates: 14 failed the 2R room-to-resistance check (VLTO, A, REGN, IDXX, MA, LMT, UPS, BR, MCK, PG, CAH, CME, OMC, AWK) and DIS and V failed the US$2,200 minimum position. No orders placed.
+- Shadows: DPZ hit its target at 10:07; IDXX, REGN, DIS, CAH, UPS, BR, CME, LMT, MA cancelled on the open filter after a gap-up. Market-filter shadows now 23 closed, 13% win, avg -0.55R, 9 live.
+- SPY line US$51,526; account US$1,526 behind by holding cash. Not evidence either way.
