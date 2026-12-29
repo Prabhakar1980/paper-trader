@@ -219,3 +219,11 @@ Read this before every run. Newest at the bottom. Process errors carry a fix; ba
 
 ## 2026-12-28
 - Market closed (Boxing Day substitute holiday). `update` processed no bars; no review, candidates or orders. Account flat at $50,000, no pending orders. Next session 29 Dec.
+
+## 2026-12-29
+- No closed trades; nothing to tag. No pending orders were live.
+- Market filter (rule 11) open: ASX 200 closed 9078.0 above its 50-day EMA 8908.8. `candidates` run: 1980 scanned, 269 passed gates, 60 shortlisted, 0 passed. 12 failed rule 16 resistance (IAG, DXS, RMD 1.2R closest), MPL, SUN, BSL, SOL failed the $2,200 minimum position. Nothing reached the news/calendar/debate review, so no skips to log; 8 shadowed (MPL, SUN, DXS, VCX, TLS, WDS, GOZ, GMG).
+- Thin post-Christmas session with the index at a new high; leaders sit just under resistance, so rule 16 kept the book flat again.
+- Shadow journal, categories with 10+ closed: resistance 15 closed, 27% win, avg -0.44R (DXS time-stopped); market-filter 15 closed, 33% win, avg +0.10R. No real trades to compare; note for the 30-trade review only.
+- Shadows: GL1 expired; WPR, QBE, MPL, MGR, TLS, VCX cancelled on the open filter after a gap-up; CCP and IAG stops moved to breakeven.
+- IOZ line $49,673 (market rose); account +$327 ahead by holding cash. The cash lead is shrinking as the market rallies. Not evidence of skill.
