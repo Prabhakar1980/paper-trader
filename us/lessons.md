@@ -136,3 +136,10 @@ Read this before every US run, together with ../lessons.md (the ASX lessons appl
 - Market filter (rule 11) open for a third session: S&P 500 closed 7419.0 above its 50-day EMA 7367.6 (gap +51, down from +65). `candidates` run once: 503 scanned, 500 passed the stock gates, 70 shortlisted, 0 candidates: 14 failed the 2R room-to-resistance check (VLTO, A, REGN, IDXX, MA, LMT, UPS, BR, MCK, PG, CAH, CME, OMC, AWK) and DIS and V failed the US$2,200 minimum position. No orders placed.
 - Shadows: DPZ hit its target at 10:07; IDXX, REGN, DIS, CAH, UPS, BR, CME, LMT, MA cancelled on the open filter after a gap-up. Market-filter shadows now 23 closed, 13% win, avg -0.55R, 9 live.
 - SPY line US$51,526; account US$1,526 behind by holding cash. Not evidence either way.
+
+## 2026-12-29
+- No closed trades; nothing to tag. No positions, no pending orders.
+- Market filter (rule 11) open for a fourth session: S&P 500 closed 7393.4 above its 50-day EMA 7368.6 (gap +25, down from +51). `candidates` run once: 503 scanned, 500 passed the stock gates, 85 shortlisted, 1 candidate (MA); 13 failed the 2R room-to-resistance check (VLTO, SBUX, REGN, IDXX, VRSK, BR, UPS, LMT, CAH, DRI, CME, OMC, MCK) and DIS and V failed the US$2,200 minimum position.
+- MA skipped (calendar): Mastercard declared a US$1.00 quarterly dividend on 1 Dec 2026, record date 8 Jan 2027 (ex-date 8 Jan under T+1), inside the 15-day window. Confirmed from the company release. MA stays blocked until after 8 Jan.
+- Shadows: A, REGN, IDXX cancelled on the open filter after a gap-up; ICE stop moved to breakeven. Market-filter shadows still 23 closed, 13% win, avg -0.55R, 9 live.
+- SPY line US$51,365; account US$1,365 behind by holding cash. Not evidence either way.

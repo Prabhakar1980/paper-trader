@@ -1,4 +1,65 @@
 {
- "date": "2026-12-28",
- "candidates": []
+ "date": "2026-12-29",
+ "candidates": [
+  {
+   "code": "MA",
+   "status": "wait: price is 0.2 ATR above the zone, place a resting limit or alert",
+   "last_close": 683.1799926757812,
+   "entry_limit": 677.8,
+   "stop": 656.05,
+   "target": 721.3,
+   "risk_per_share": 21.75,
+   "stop_atr": 1.96,
+   "atr": 11.0806,
+   "qty": 4,
+   "value": 2711.2,
+   "risk_dollars": 89.04,
+   "drag_pct": 0.07,
+   "zone": {
+    "kind": "fair_value_gap",
+    "low": 674.85,
+    "high": 680.76,
+    "confluence": [
+     "fair_value_gap",
+     "fair_value_gap"
+    ]
+   },
+   "resistance": null,
+   "swing_low": 657.1599731445312,
+   "odds": {
+    "p_target_first": 0.2932,
+    "p_stop_first": 0.4902,
+    "expected_R": 0.202
+   },
+   "odds_neutral": {
+    "p_target_first": 0.2349,
+    "p_stop_first": 0.5578,
+    "expected_R": -0.003
+   },
+   "scan": {
+    "score": 90,
+    "setup": "watch",
+    "price": 683.18,
+    "rsi": 63.3,
+    "atr_pct": 1.62,
+    "roc60_pct": 23.7,
+    "rs60_vs_index_pct": 28.0,
+    "dist_52w_high_pct": -0.4,
+    "vol_ratio": 0.89,
+    "turnover_aud": 1804213437,
+    "trend": "bullish",
+    "parts": {
+     "trend": 35,
+     "momentum": 25,
+     "structure": 20,
+     "volume_liquidity": 10
+    },
+    "ticker": "MA"
+   },
+   "notes": [
+    "stop widened to 1.0 ATR below entry so ordinary noise does not trigger it",
+    "no swing-high resistance above price in the lookback (price discovery), targets are R-multiples only"
+   ]
+  }
+ ]
 }
