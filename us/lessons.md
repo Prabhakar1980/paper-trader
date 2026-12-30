@@ -143,3 +143,10 @@ Read this before every US run, together with ../lessons.md (the ASX lessons appl
 - MA skipped (calendar): Mastercard declared a US$1.00 quarterly dividend on 1 Dec 2026, record date 8 Jan 2027 (ex-date 8 Jan under T+1), inside the 15-day window. Confirmed from the company release. MA stays blocked until after 8 Jan.
 - Shadows: A, REGN, IDXX cancelled on the open filter after a gap-up; ICE stop moved to breakeven. Market-filter shadows still 23 closed, 13% win, avg -0.55R, 9 live.
 - SPY line US$51,365; account US$1,365 behind by holding cash. Not evidence either way.
+
+## 2026-12-30
+- No closed trades; nothing to tag. No positions, no pending orders.
+- Market filter (rule 11) SHUT again after four open sessions: S&P 500 closed 7331.4, below its 50-day EMA 7367.1 (… 7419 → 7393 → 7331; the gap shrank +51 → +25 → -36). `candidates` run once: 503 scanned, 500 passed the stock gates, 80 shortlisted; none reviewed, no orders placed. 8 gate-shut names (REGN, IDXX, DIS, LMT, DRI, BR, TSN, UPS) went to the shadow journal.
+- Shadows: VLTO, V, MA, SBUX, VRSK filled (all after 10:30); DIS, LMT, REGN, IDXX, BR, UPS, CAH, DRI cancelled on the open filter after a gap-up. Market-filter shadows still 23 closed, 13% win, avg -0.55R, 17 live.
+- Note: the report's "Gates: OPEN" line reflects the account budgets from `update`; the market filter checked in `candidates` is shut. Trust the candidates gate.
+- SPY line US$50,901; account US$901 behind by holding cash. Not evidence either way.
