@@ -1,4 +1,64 @@
 {
- "date": "2026-12-29",
- "candidates": []
+ "date": "2026-12-30",
+ "candidates": [
+  {
+   "code": "CCP",
+   "status": "wait: price is 0.4 ATR above the zone, place a resting limit or alert",
+   "last_close": 16.200000762939453,
+   "entry_limit": 15.97,
+   "stop": 15.4,
+   "target": 17.11,
+   "risk_per_share": 0.57,
+   "stop_atr": 1.93,
+   "atr": 0.2953,
+   "qty": 153,
+   "value": 2443.41,
+   "risk_dollars": 99.74,
+   "drag_pct": 0.45,
+   "zone": {
+    "kind": "fair_value_gap",
+    "low": 15.86,
+    "high": 16.08,
+    "confluence": [
+     "fair_value_gap"
+    ]
+   },
+   "resistance": null,
+   "swing_low": 15.430000305175781,
+   "odds": {
+    "p_target_first": 0.3416,
+    "p_stop_first": 0.5413,
+    "expected_R": 0.217
+   },
+   "odds_neutral": {
+    "p_target_first": 0.2974,
+    "p_stop_first": 0.5865,
+    "expected_R": 0.073
+   },
+   "scan": {
+    "score": 90,
+    "setup": "watch",
+    "price": 16.2,
+    "rsi": 66.0,
+    "atr_pct": 1.82,
+    "roc60_pct": 14.0,
+    "rs60_vs_index_pct": 9.5,
+    "dist_52w_high_pct": -0.6,
+    "vol_ratio": 0.72,
+    "turnover_aud": 2767319,
+    "trend": "bullish",
+    "parts": {
+     "trend": 35,
+     "momentum": 25,
+     "structure": 20,
+     "volume_liquidity": 10
+    },
+    "ticker": "CCP"
+   },
+   "notes": [
+    "stop widened to 1.0 ATR below entry so ordinary noise does not trigger it",
+    "no swing-high resistance above price in the lookback (price discovery), targets are R-multiples only"
+   ]
+  }
+ ]
 }

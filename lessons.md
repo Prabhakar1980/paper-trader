@@ -227,3 +227,12 @@ Read this before every run. Newest at the bottom. Process errors carry a fix; ba
 - Shadow journal, categories with 10+ closed: resistance 15 closed, 27% win, avg -0.44R (DXS time-stopped); market-filter 15 closed, 33% win, avg +0.10R. No real trades to compare; note for the 30-trade review only.
 - Shadows: GL1 expired; WPR, QBE, MPL, MGR, TLS, VCX cancelled on the open filter after a gap-up; CCP and IAG stops moved to breakeven.
 - IOZ line $49,673 (market rose); account +$327 ahead by holding cash. The cash lead is shrinking as the market rallies. Not evidence of skill.
+
+## 2026-12-30
+- No closed trades; nothing to tag. No pending orders were live.
+- Market filter (rule 11) open: ASX 200 closed 9075.8 above its 50-day EMA 8915.3. `candidates` run: 1979 scanned, 263 passed gates, 58 shortlisted, 1 passed (CCP). 11 failed rule 16 resistance (RMD 1.1R closest), IAG, MPL, SUN, BSL, SOL failed the $2,200 minimum position; 8 shadowed (MPL, SUN, BSL, MVA, VCX, AIA, BWP, TLS).
+- CCP skipped on debate (+0.47, no edge → WATCH): skill risk gate FAIL on reward:risk (2.00R after costs, same pattern as SUN earlier), stop-first 54% in replays, drift-neutral expectancy +0.073R (below the 0.10R bar), RSI 66 on thin holiday volume. Calendar clear: HY results ~early Feb (3 Feb last year), interim ex-div ~Mar, both after the 15-day window; no halts or raisings found.
+- A candidate sized exactly at 2.0R will always fail the skill's after-costs reward:risk check. Note for the 30-trade review: the engine's 2R target and the skill's gate disagree at the margin; do not change either without Prabhakar.
+- Shadow journal, categories with 10+ closed: resistance 17 closed, 28% win, avg -0.34R (still protecting the account, but less so); market-filter 15 closed, 33% win, avg +0.10R. No real trades to compare; note for the 30-trade review only.
+- Shadows: DXS filled 11:00; GOZ filled and stopped in the same 11:00 bar; AIA time-stopped; BSL, MVA, MPL, SUN, VCX, TLS, WDS, GMG cancelled on the open filter after a gap-up.
+- IOZ line $49,700; account +$300 ahead by holding cash. Not evidence of skill.
