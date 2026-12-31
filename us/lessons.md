@@ -150,3 +150,9 @@ Read this before every US run, together with ../lessons.md (the ASX lessons appl
 - Shadows: VLTO, V, MA, SBUX, VRSK filled (all after 10:30); DIS, LMT, REGN, IDXX, BR, UPS, CAH, DRI cancelled on the open filter after a gap-up. Market-filter shadows still 23 closed, 13% win, avg -0.55R, 17 live.
 - Note: the report's "Gates: OPEN" line reflects the account budgets from `update`; the market filter checked in `candidates` is shut. Trust the candidates gate.
 - SPY line US$50,901; account US$901 behind by holding cash. Not evidence either way.
+
+## 2026-12-31
+- No closed trades; nothing to tag. No positions, no pending orders.
+- Market filter (rule 11) shut for a second session: S&P 500 closed 7265.6, below its 50-day EMA 7363.1 (… 7393 → 7331 → 7266; gap -36 → -98). `candidates` run once: 503 scanned, 500 passed the stock gates, 67 shortlisted; none reviewed, no orders placed. Gate-shut names (OMC, FOXA, FOX, TMO, OKE, KMI, IDXX, REGN) went to the shadow journal.
+- Shadows: BR and UPS filled (after 10:30); EW time-stopped; REGN, IDXX, DIS, LMT, DRI, TSN cancelled on the open filter after a gap-up. Market-filter shadows now 24 closed, 12% win, avg -0.55R, 18 live.
+- SPY line US$50,468; account US$468 behind by holding cash. Not evidence either way. Next session Mon 4 Jan 2027 (1 Jan holiday).
