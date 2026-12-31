@@ -236,3 +236,11 @@ Read this before every run. Newest at the bottom. Process errors carry a fix; ba
 - Shadow journal, categories with 10+ closed: resistance 17 closed, 28% win, avg -0.34R (still protecting the account, but less so); market-filter 15 closed, 33% win, avg +0.10R. No real trades to compare; note for the 30-trade review only.
 - Shadows: DXS filled 11:00; GOZ filled and stopped in the same 11:00 bar; AIA time-stopped; BSL, MVA, MPL, SUN, VCX, TLS, WDS, GMG cancelled on the open filter after a gap-up.
 - IOZ line $49,700; account +$300 ahead by holding cash. Not evidence of skill.
+
+## 2026-12-31
+- No closed trades; nothing to tag. No pending orders were live.
+- Market filter (rule 11) open: ASX 200 closed 8994.5 above its 50-day EMA 8918.4 (index fell ~81 points). `candidates` run: 1979 scanned, 264 passed gates, 53 shortlisted, 0 passed. 14 failed rule 16 resistance (NHF 1.4R closest), ALL failed the $2,200 minimum position, COH failed replay expectancy (-0.17R). Nothing reached the news/calendar/debate review, so no skips to log; 8 shadowed (SHL, QBE, DOW, MPL, SUN, MND, TLS, WDS).
+- Shadow journal, categories with 10+ closed: resistance 19 closed, 32% win, avg -0.35R (DXS stopped, TPG time-stopped); market-filter 16 closed, 31% win, avg +0.06R. No real trades to compare; note for the 30-trade review only.
+- Shadows: BWP filled 11:01; CIP breakeven-stopped; DXS stopped; TPG time-stopped; MPL, SUN, BSL, MVA, VCX, AIA, TLS cancelled on the open filter after a gap-up.
+- IOZ line $49,141 (market fell); account +$859 ahead by holding cash. Not evidence of skill.
+- Year ends flat in cash with 0 closed trades in seven weeks: the rules are filtering hard. Go-live criterion 1 (30 trades) is far off; raise trade frequency at the 30-trade review only, never by loosening fixed rules.
