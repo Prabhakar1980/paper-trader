@@ -244,3 +244,6 @@ Read this before every run. Newest at the bottom. Process errors carry a fix; ba
 - Shadows: BWP filled 11:01; CIP breakeven-stopped; DXS stopped; TPG time-stopped; MPL, SUN, BSL, MVA, VCX, AIA, TLS cancelled on the open filter after a gap-up.
 - IOZ line $49,141 (market fell); account +$859 ahead by holding cash. Not evidence of skill.
 - Year ends flat in cash with 0 closed trades in seven weeks: the rules are filtering hard. Go-live criterion 1 (30 trades) is far off; raise trade frequency at the 30-trade review only, never by loosening fixed rules.
+
+## 2027-01-01
+- Market closed (New Year's Day). `update` processed no bars; no review, candidates or orders. Account flat at $50,000, no pending orders. Next session 2 Jan.
