@@ -246,4 +246,4 @@ Read this before every run. Newest at the bottom. Process errors carry a fix; ba
 - Year ends flat in cash with 0 closed trades in seven weeks: the rules are filtering hard. Go-live criterion 1 (30 trades) is far off; raise trade frequency at the 30-trade review only, never by loosening fixed rules.
 
 ## 2027-01-01
-- Market closed (New Year's Day). `update` processed no bars; no review, candidates or orders. Account flat at $50,000, no pending orders. Next session 2 Jan.
+- Market closed (New Year's Day). `update` processed no bars; no review, candidates or orders. Account flat at $50,000, no pending orders. Next session Mon 4 Jan.
